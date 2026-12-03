@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>창의미래교육 구인 관리자</title>
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#f4f6f3;color:#1d2a24;font:15px/1.55 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1080px;margin:0 auto;padding:24px 18px 64px}
+h1{font-size:24px;margin:0}h2{font-size:19px;margin:0 0 12px}
+button,input,select,textarea{font:inherit}
+button{border:1px solid #9fada5;background:#fff;border-radius:7px;padding:7px 13px;cursor:pointer}
+button.main{background:#17694a;border-color:#17694a;color:#fff;font-weight:700}
+button.danger{color:#b3261e;border-color:#d9a5a1}
+button:disabled{opacity:.6;cursor:wait}
+input,select,textarea{border:1px solid #9fada5;border-radius:7px;padding:8px 10px;background:#fff;width:100%}
+.bar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-bottom:16px}.bar h1{margin-right:auto}
+a{color:#17694a}
+.card{background:#fff;border:1px solid #d5ddd8;border-radius:10px;padding:20px;margin-bottom:14px}
+.login{max-width:360px;margin:12vh auto 0}
+.tabs button[aria-selected=true]{background:#1d2a24;color:#fff;border-color:#1d2a24}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.grid label,.login label,.pw label{display:block;font-weight:700}.grid .wide{grid-column:1/-1}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}.row>.t{flex:1 1 260px}
+.muted{color:#55635c;font-size:14px}
+.tag{display:inline-block;border-radius:5px;padding:1px 8px;font-size:13px;background:#e6ebe8;margin-left:6px}
+.tag.on{background:#d5efe2;color:#0e5137}.tag.dup{background:#fbe8c0;color:#6b4a00}
+.err{color:#b3261e;font-weight:700}
+.scroll{overflow-x:auto;background:#fff;border:1px solid #d5ddd8;border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:960px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #e3e9e5}th{font-size:14px;color:#55635c;white-space:nowrap}
+td.nw{white-space:nowrap}
+:focus-visible{outline:3px solid #e0a526;outline-offset:2px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2a24;color:#fff;padding:10px 18px;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+  <form id="login" class="card login">
+    <h1>창의미래교육 구인 관리자</h1>
+    <p><label for="pw">비밀번호</label><input type="password" id="pw" autocomplete="current-password"></p>
+    <p class="err" id="loginErr" role="alert" hidden></p>
+    <button class="main">로그인</button>
+  </form>
+
+  <div id="app" hidden>
+    <div class="bar">
+      <h1>창의미래교육 구인 관리자</h1>
+      <a id="folder" target="_blank" rel="noopener">드라이브 서류함</a>
+      <a id="sheet" target="_blank" rel="noopener">구글 시트</a>
+      <button id="reload" type="button">새로고침</button>
+      <button id="logout" type="button">로그아웃</button>
+    </div>
+    <div class="bar tabs" role="tablist">
+      <button type="button" role="tab" data-tab="jobsTab" aria-selected="true">공고</button>
+      <button type="button" role="tab" data-tab="appsTab" aria-selected="false">신청자</button>
+      <button type="button" role="tab" data-tab="setTab" aria-selected="false">비밀번호</button>
+    </div>
+
+    <section id="jobsTab">
+      <p><button class="main" id="newJob" type="button">+ 새 공고</button></p>
+      <form id="jobForm" class="card" hidden>
+        <h2 id="jobFormTitle"></h2>
+        <div class="grid">
+          <label class="wide">제목<input id="j_title" maxlength="100"></label>
+          <label>근무지<input id="j_place" maxlength="100"></label>
+          <label>근무시간<input id="j_work" maxlength="100"></label>
+          <label>급여<input id="j_pay" maxlength="100"></label>
+          <label>모집인원<input id="j_count" maxlength="30"></label>
+          <label>마감일 (비우면 상시)<input id="j_deadline" type="date"></label>
+          <label>상태<select id="j_status"><option>공개</option><option>비공개</option><option>마감</option></select></label>
+          <label class="wide">상세내용<textarea id="j_detail" rows="8" maxlength="5000"></textarea></label>
+        </div>
+        <p><button class="main">저장</button> <button type="button" id="jobCancel">취소</button></p>
+      </form>
+      <div id="jobList"></div>
+    </section>
+
+    <section id="appsTab" hidden>
+      <div class="grid" style="margin-bottom:14px">
+        <label>공고<select id="fJob"></select></label>
+        <label>상태<select id="fStatus"><option value="">전체</option><option>신규</option><option>연락완료</option><option>합격</option><option>불합격</option></select></label>
+        <label>이름·전화번호 검색<input id="fText" type="search"></label>
+      </div>
+      <p class="muted" id="appCount"></p>
+      <div class="scroll"><table>
+        <thead><tr><th>신청일시</th><th>공고</th><th>이름</th><th>전화번호</th><th>이력서</th><th>상태</th><th>메모</th><th></th></tr></thead>
+        <tbody id="appRows"></tbody>
+      </table></div>
+    </section>
+
+    <section id="setTab" hidden>
+      <form id="pwForm" class="card pw" style="max-width:420px">
+        <h2>비밀번호 바꾸기</h2>
+        <p><label>현재 비밀번호<input type="password" id="pwOld" autocomplete="current-password"></label></p>
+        <p><label>새 비밀번호 (10글자 이상)<input type="password" id="pwNew" autocomplete="new-password"></label></p>
+        <button class="main">바꾸기</button>
+      </form>
+    </section>
+  </div>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script>
+var $ = function (id) { return document.getElementById(id); };
+var token = '', data = { jobs: [], apps: [] }, editId = '';
+var FIELDS = ['title', 'place', 'work', 'pay', 'count', 'deadline', 'status', 'detail'];
+var STATUS = ['신규', '연락완료', '합격', '불합격'];
+
+function call(fn, args, done, bad) {
+  api(fn, args).then(function (x) {
+    if (x.ok) { done(x.data); return; }
+    if (x.code === 'login') signOut();
+    (bad || toast)(x.error || '문제가 생겼습니다.');
+  });
+}
+var timer;
+function toast(m) { $('toast').textContent = m; $('toast').hidden = false; clearTimeout(timer); timer = setTimeout(function () { $('toast').hidden = true; }, 4000); }
+function el(tag, text, cls) { var e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+function btn(text, fn, cls) { var b = el('button', text, cls); b.type = 'button'; b.onclick = fn; return b; }
+function opt(v, t) { var o = el('option', t); o.value = v; return o; }
+
+function signOut() {
+  token = ''; data = { jobs: [], apps: [] };
+  $('appRows').textContent = ''; $('jobList').textContent = '';
+  $('app').hidden = true; $('login').hidden = false;
+}
+$('login').onsubmit = function (e) {
+  e.preventDefault();
+  var b = this.querySelector('button');
+  b.disabled = true; $('loginErr').hidden = true;
+  call('adminLogin', [$('pw').value], function (t) {
+    b.disabled = false; token = t; $('pw').value = '';
+    $('login').hidden = true; $('app').hidden = false;
+    load();
+  }, function (m) { b.disabled = false; $('loginErr').textContent = m; $('loginErr').hidden = false; });
+};
+$('logout').onclick = function () { call('adminLogout', [token], function () {}); signOut(); };
+$('reload').onclick = function () { load('새로고침했습니다.'); };
+
+function load(msg) {
+  call('adminData', [token], function (d) {
+    data = d;
+    $('folder').href = d.folderUrl; $('sheet').href = d.sheetUrl;
+    drawJobs(); drawFilter(); drawApps();
+    if (msg) toast(msg);
+  });
+}
+
+document.querySelectorAll('[data-tab]').forEach(function (b) {
+  b.onclick = function () {
+    document.querySelectorAll('[data-tab]').forEach(function (x) {
+      x.setAttribute('aria-selected', x === b);
+      $(x.dataset.tab).hidden = x !== b;
+    });
+  };
+});
+
+/* 공고 */
+function drawJobs() {
+  var box = $('jobList'); box.textContent = '';
+  if (!data.jobs.length) { box.appendChild(el('p', '아직 공고가 없습니다. "새 공고"를 눌러 만들어 주세요.', 'muted')); return; }
+  data.jobs.forEach(function (j) {
+    var n = data.apps.filter(function (a) { return a.jobId === j.id; }).length;
+    var c = el('div', '', 'card row'), t = el('div', '', 't'), h = el('b', j.title);
+    h.appendChild(el('span', j.open ? '모집 중' : j.status === '공개' ? '기한 지남' : j.status, 'tag' + (j.open ? ' on' : '')));
+    t.appendChild(h);
+    t.appendChild(el('div', (j.deadline ? j.deadline + ' 마감' : '상시 모집') + ' · 신청 ' + n + '명', 'muted'));
+    c.appendChild(t);
+    c.appendChild(btn('신청자 보기', function () { $('fJob').value = j.id; drawApps(); document.querySelector('[data-tab=appsTab]').click(); }));
+    c.appendChild(btn('신청 주소', function () { prompt('이 주소를 복사해서 공유하세요.', new URL('./', location.href).href + '?job=' + j.id); }));
+    c.appendChild(btn('수정', function () { edit(j); }));
+    c.appendChild(btn('삭제', function () {
+      if (confirm('"' + j.title + '" 공고를 삭제할까요?')) call('adminDeleteJob', [token, j.id], function () { load('삭제했습니다.'); });
+    }, 'danger'));
+    box.appendChild(c);
+  });
+}
+function edit(j) {
+  editId = j ? j.id : '';
+  $('jobFormTitle').textContent = j ? '공고 수정' : '새 공고';
+  FIELDS.forEach(function (f) { $('j_' + f).value = j ? j[f] : f === 'status' ? '공개' : ''; });
+  $('jobForm').hidden = false;
+  $('jobForm').scrollIntoView();
+  $('j_title').focus();
+}
+$('newJob').onclick = function () { edit(null); };
+$('jobCancel').onclick = function () { $('jobForm').hidden = true; };
+$('jobForm').onsubmit = function (e) {
+  e.preventDefault();
+  var b = this.querySelector('.main'), d = { id: editId };
+  FIELDS.forEach(function (f) { d[f] = $('j_' + f).value; });
+  b.disabled = true;
+  call('adminSaveJob', [token, d], function () { b.disabled = false; $('jobForm').hidden = true; load('저장했습니다.'); },
+    function (m) { b.disabled = false; toast(m); });
+};
+
+/* 신청자 */
+function drawFilter() {
+  var v = $('fJob').value; $('fJob').textContent = '';
+  $('fJob').appendChild(opt('', '전체'));
+  data.jobs.forEach(function (j) { $('fJob').appendChild(opt(j.id, j.title)); });
+  $('fJob').value = data.jobs.some(function (j) { return j.id === v; }) ? v : '';
+}
+['fJob', 'fStatus', 'fText'].forEach(function (id) { $(id).oninput = drawApps; });
+function drawApps() {
+  var q = $('fText').value.replace(/[\s-]/g, ''), seen = {};
+  data.apps.forEach(function (a) { var k = a.jobId + a.phone; seen[k] = (seen[k] || 0) + 1; });
+  var list = data.apps.filter(function (a) {
+    return (!$('fJob').value || a.jobId === $('fJob').value) && (!$('fStatus').value || a.status === $('fStatus').value) &&
+      (!q || (a.name + a.phone).replace(/[\s-]/g, '').indexOf(q) >= 0);
+  });
+  $('appCount').textContent = list.length + '명';
+  var body = $('appRows'); body.textContent = '';
+  list.forEach(function (a) {
+    var tr = el('tr');
+    function td(x, cls) { var c = el('td', typeof x === 'string' ? x : '', cls); if (typeof x !== 'string') c.appendChild(x); tr.appendChild(c); return c; }
+    td(a.created, 'nw'); td(a.jobTitle);
+    var nm = td(a.name, 'nw');
+    if (seen[a.jobId + a.phone] > 1) nm.appendChild(el('span', '중복', 'tag dup'));
+    var tel = el('a', a.phone); tel.href = 'tel:' + a.phone; td(tel, 'nw');
+    if (a.fileId) {
+      var link = el('a', '열기'); link.title = a.fileName; link.target = '_blank'; link.rel = 'noopener';
+      link.href = 'https://drive.google.com/file/d/' + encodeURIComponent(a.fileId) + '/view'; td(link, 'nw');
+    } else td('없음', 'muted');
+    var s = el('select'); STATUS.forEach(function (x) { s.appendChild(opt(x, x)); }); s.value = a.status; s.style.minWidth = '104px';
+    s.setAttribute('aria-label', a.name + ' 상태');
+    var m = el('input'); m.value = a.memo; m.maxLength = 1000; m.style.minWidth = '130px';
+    m.setAttribute('aria-label', a.name + ' 메모');
+    function save() {
+      call('adminSaveApp', [token, a.id, s.value, m.value], function () { a.status = s.value; a.memo = m.value; toast('저장했습니다.'); },
+        function (x) { s.value = a.status; m.value = a.memo; toast(x); });
+    }
+    s.onchange = save; m.onchange = save;
+    td(s); td(m);
+    td(btn('삭제', function () {
+      if (confirm(a.name + '님의 신청을 삭제할까요?\n목록에서 지워지고, 이력서 파일은 드라이브 휴지통으로 이동합니다.')) call('adminDeleteApp', [token, a.id], function () { load('삭제했습니다.'); });
+    }, 'danger'), 'nw');
+    body.appendChild(tr);
+  });
+}
+
+/* 비밀번호 */
+$('pwForm').onsubmit = function (e) {
+  e.preventDefault();
+  call('adminChangePassword', [token, $('pwOld').value, $('pwNew').value], function (t) {
+    token = t; $('pwForm').reset(); toast('비밀번호를 바꿨습니다.');
+  });
+};
+</script>
+</body>
+</html>

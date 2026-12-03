@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>창의미래교육 구인</title>
+<meta name="description" content="창의미래교육 구인공지를 보고 바로 신청하세요.">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#f4f6f3;color:#1d2a24;font:16px/1.6 "Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:680px;margin:0 auto;padding:32px 18px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:23px;margin:0 0 12px;line-height:1.35}h3{font-size:18px;margin:32px 0 8px}
+.sub{color:#55635c;margin:0 0 24px}
+.job{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid #d5ddd8;border-radius:10px;padding:18px;margin-bottom:12px;cursor:pointer}
+.job:hover{border-color:#17694a}.job b{display:block;font-size:18px}.job span{color:#55635c;font-size:15px}
+.card{background:#fff;border:1px solid #d5ddd8;border-radius:10px;padding:22px}
+dl{display:grid;grid-template-columns:84px 1fr;gap:6px 12px;margin:0 0 16px}dt{color:#55635c}dd{margin:0}
+.detail{white-space:pre-wrap;border-top:1px solid #e3e9e5;padding-top:16px}
+label.f{display:block;font-weight:700;margin:16px 0 6px}
+input[type=text],input[type=tel],input[type=file]{width:100%;font:inherit;padding:12px;border:1px solid #9fada5;border-radius:8px;background:#fff}
+.hint{font-size:14px;color:#55635c;margin:6px 0 0}
+.agree{background:#f4f6f3;border-radius:8px;padding:14px;margin:20px 0;font-size:14px}
+.agree label{display:flex;gap:8px;font-weight:700;font-size:16px;margin-top:10px;align-items:center}.agree input{width:20px;height:20px;flex:none}
+.go{width:100%;font:inherit;font-weight:700;font-size:18px;color:#fff;background:#17694a;border:0;border-radius:8px;padding:14px;cursor:pointer}
+.go:disabled{opacity:.6;cursor:wait}
+.back{font:inherit;background:none;border:0;color:#17694a;padding:8px 0;cursor:pointer;margin-bottom:8px}
+.err{color:#b3261e;font-weight:700;margin:12px 0}
+.hp{position:absolute;left:-9999px}
+:focus-visible{outline:3px solid #e0a526;outline-offset:2px}
+header{background:#17694a}header div{max-width:680px;margin:0 auto;padding:16px 18px}header a{color:#fff;font-weight:700;font-size:18px;text-decoration:none}
+</style>
+</head>
+<body>
+<header><div><a href="./">창의미래교육 구인</a></div></header>
+<main>
+  <section id="list">
+    <h1>함께 일할 분을 찾습니다</h1>
+    <p class="sub">공고를 누르면 내용을 보고 신청할 수 있습니다.</p>
+    <div id="jobs" aria-live="polite">불러오는 중입니다…</div>
+  </section>
+
+  <section id="view" hidden>
+    <button class="back" id="back" type="button">← 공고 목록</button>
+    <div class="card">
+      <h2 id="title"></h2>
+      <dl id="info"></dl>
+      <div class="detail" id="detail"></div>
+    </div>
+    <h3>신청하기</h3>
+    <form class="card" id="form" novalidate>
+      <label class="f" for="name" style="margin-top:0">이름</label>
+      <input type="text" id="name" maxlength="30" autocomplete="name">
+      <label class="f" for="phone">전화번호</label>
+      <input type="tel" id="phone" maxlength="13" inputmode="numeric" autocomplete="tel" placeholder="010-1234-5678">
+      <label class="f" for="file">이력서 (선택)</label>
+      <input type="file" id="file" accept=".pdf,.doc,.docx,.hwp,.hwpx,.jpg,.jpeg,.png">
+      <p class="hint">PDF, 한글, 워드, 사진 파일 1개. 10MB까지 가능합니다.</p>
+      <div class="hp" aria-hidden="true"><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+      <div class="agree">
+        <div>수집 항목: 이름, 전화번호, 이력서(제출한 경우)<br>이용 목적: 채용 심사와 연락<br>보관 기간: 채용이 끝난 뒤 지체 없이 파기<br>동의하지 않을 수 있으나, 그 경우 신청할 수 없습니다.</div>
+        <label><input type="checkbox" id="agree">개인정보 수집·이용에 동의합니다</label>
+      </div>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button class="go" id="go">신청하기</button>
+    </form>
+  </section>
+
+  <section id="done" class="card" hidden>
+    <h2>신청이 완료되었습니다</h2>
+    <p id="doneText"></p>
+    <button class="back" id="again" type="button">← 공고 목록</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script>
+var $ = function (id) { return document.getElementById(id); };
+var jobs = [], cur = null;
+
+function call(fn, args, done, bad) {
+  api(fn, args).then(function (x) { if (x.ok) done(x.data); else bad(x.error || '문제가 생겼습니다.'); });
+}
+function show(id) {
+  ['list', 'view', 'done'].forEach(function (s) { $(s).hidden = s !== id; });
+  window.scrollTo(0, 0);
+}
+function el(tag, text) { var e = document.createElement(tag); e.textContent = text; return e; }
+
+function drawList() {
+  var box = $('jobs');
+  box.textContent = '';
+  if (!jobs.length) { box.textContent = '지금은 모집 중인 공고가 없습니다.'; return; }
+  jobs.forEach(function (j) {
+    var b = document.createElement('button');
+    b.className = 'job'; b.type = 'button';
+    b.appendChild(el('b', j.title));
+    b.appendChild(el('span', [j.place, j.pay, j.deadline ? j.deadline + ' 마감' : '상시 모집'].filter(Boolean).join(' · ')));
+    b.onclick = function () { openJob(j); };
+    box.appendChild(b);
+  });
+}
+function openJob(j) {
+  cur = j;
+  $('title').textContent = j.title;
+  $('info').textContent = '';
+  [['근무지', j.place], ['근무시간', j.work], ['급여', j.pay], ['모집인원', j.count], ['마감일', j.deadline || '상시 모집']].forEach(function (p) {
+    if (!p[1]) return;
+    $('info').appendChild(el('dt', p[0]));
+    $('info').appendChild(el('dd', p[1]));
+  });
+  $('detail').textContent = j.detail;
+  $('detail').hidden = !j.detail;
+  err('');
+  show('view');
+}
+function err(m) { $('err').textContent = m; $('err').hidden = !m; }
+
+$('phone').oninput = function () {
+  var n = this.value.replace(/\D/g, '').slice(0, 11);
+  var a = n.slice(0, 2) === '02' ? 2 : 3;
+  var rest = n.slice(a, a + 8);
+  var cut = rest.length > 7 ? 4 : 3;
+  this.value = n.slice(0, a) + (rest ? '-' + rest.slice(0, cut) : '') + (rest.length > cut ? '-' + rest.slice(cut) : '');
+};
+$('back').onclick = $('again').onclick = function () { show('list'); };
+
+$('form').onsubmit = function (e) {
+  e.preventDefault();
+  var name = $('name').value.trim(), phone = $('phone').value, f = $('file').files[0];
+  if (name.length < 2) { err('이름을 2글자 이상 입력해 주세요.'); $('name').focus(); return; }
+  if (!/^0\d{1,2}-\d{3,4}-\d{4}$/.test(phone)) { err('전화번호를 다시 확인해 주세요. 예: 010-1234-5678'); $('phone').focus(); return; }
+  if (f && !/\.(pdf|docx?|hwpx?|jpe?g|png)$/i.test(f.name)) { err('PDF, 한글, 워드, 사진 파일만 올릴 수 있습니다.'); return; }
+  if (f && f.size > 10 * 1024 * 1024) { err('파일은 10MB까지 올릴 수 있습니다.'); return; }
+  if (!$('agree').checked) { err('개인정보 수집·이용에 동의해 주세요.'); $('agree').focus(); return; }
+  err('');
+  busy(true);
+  var d = { jobId: cur.id, name: name, phone: phone, agree: true, website: $('website').value, file: null };
+  if (!f) { send(d); return; }
+  var r = new FileReader();
+  r.onload = function () { d.file = { name: f.name, data: String(r.result).split(',')[1] || '' }; send(d); };
+  r.onerror = function () { busy(false); err('파일을 읽지 못했습니다. 다시 선택해 주세요.'); };
+  r.readAsDataURL(f);
+};
+function busy(on) { $('go').disabled = on; $('back').disabled = on; $('go').textContent = on ? '보내는 중입니다…' : '신청하기'; }
+function send(d) {
+  call('submitApplication', [d], function () {
+    busy(false);
+    $('form').reset();
+    $('doneText').textContent = '"' + cur.title + '" 공고에 신청했습니다. 확인 후 입력하신 번호로 연락드리겠습니다.';
+    show('done');
+  }, function (m) { busy(false); err(m); });
+}
+
+call('listOpenJobs', [], function (list) {
+  jobs = list;
+  drawList();
+  var want = new URLSearchParams(location.search).get('job');
+  if (!want) return;
+  var j = jobs.filter(function (x) { return x.id === want; })[0];
+  if (j) openJob(j);
+  else $('jobs').prepend(el('p', '찾으시는 공고는 마감되었습니다.'));
+}, function (m) { $('jobs').textContent = m; });
+</script>
+</body>
+</html>
