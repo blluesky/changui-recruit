@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김포·강화 교육지원청 구인 모아보기</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2430; --sub: #5f6b7a; --line: #e3e7ec;
+    --gimpo: #1f6feb; --gimpo-bg: #e8f0fe; --ganghwa: #0f8a5f; --ganghwa-bg: #e3f5ec;
+    --new: #d93025; --warn: #b45309;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1318; --card:#181d24; --ink:#e6e9ee; --sub:#9aa5b4; --line:#2a313b;
+      --gimpo-bg:#16263f; --ganghwa-bg:#12302a; --gimpo:#6ea8ff; --ganghwa:#4cc79b; --new:#ff6b60; --warn:#f0a43a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  header { background:var(--card); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:5; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .top { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 0 8px; flex-wrap:wrap; }
+  h1 { font-size:19px; margin:0; }
+  .meta { font-size:13px; color:var(--sub); display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .dot { width:8px; height:8px; border-radius:50%; display:inline-block; margin-right:4px; background:#9aa5b4; }
+  .dot.ok { background:#16a34a; } .dot.bad { background:var(--new); }
+  .controls { display:flex; gap:8px; padding:6px 0 12px; flex-wrap:wrap; align-items:center; }
+  .tabs { display:flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .tabs button { border:0; background:transparent; color:var(--ink); padding:8px 14px; font-size:14px; cursor:pointer; }
+  .tabs button + button { border-left:1px solid var(--line); }
+  .tabs button[aria-pressed="true"] { background:var(--ink); color:var(--card); font-weight:600; }
+  input[type=search] { flex:1; min-width:180px; padding:8px 12px; border:1px solid var(--line); border-radius:8px;
+    font-size:14px; background:var(--card); color:var(--ink); }
+  label.chk { font-size:13px; color:var(--sub); display:flex; gap:4px; align-items:center; cursor:pointer; }
+  .refresh { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:8px; padding:7px 10px; cursor:pointer; font-size:13px; }
+  main { padding:14px 0 40px; }
+  .summary { font-size:13px; color:var(--sub); margin:0 0 10px; }
+  .alert { background:#fff4e5; color:#7a4b00; border:1px solid #f5d39a; border-radius:8px; padding:10px 12px; font-size:13px; margin-bottom:12px; }
+  @media (prefers-color-scheme: dark) { .alert { background:#33260f; color:#f5d39a; border-color:#5b4212; } }
+  ul.list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+  li.job a { display:block; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px;
+    color:inherit; text-decoration:none; }
+  li.job a:hover { border-color:var(--sub); }
+  .row1 { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin-bottom:6px; font-size:12px; }
+  .badge { padding:2px 7px; border-radius:5px; font-weight:600; }
+  .b-김포 { background:var(--gimpo-bg); color:var(--gimpo); }
+  .b-강화 { background:var(--ganghwa-bg); color:var(--ganghwa); }
+  .b-new { color:var(--new); border:1px solid var(--new); padding:1px 6px; }
+  .b-type { background:var(--bg); color:var(--sub); }
+  .title { font-size:15px; line-height:1.45; font-weight:500; word-break:keep-all; overflow-wrap:anywhere; }
+  .row2 { margin-top:6px; font-size:12.5px; color:var(--sub); display:flex; gap:12px; flex-wrap:wrap; }
+  .dday { font-weight:600; color:var(--warn); }
+  .dday.closed { color:var(--sub); font-weight:400; text-decoration:line-through; }
+  .empty { text-align:center; color:var(--sub); padding:40px 0; }
+  footer { font-size:12px; color:var(--sub); padding:0 0 30px; line-height:1.6; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>김포·강화 교육지원청 구인</h1>
+      <div class="meta">
+        <span id="st-김포"><span class="dot"></span>김포</span>
+        <span id="st-강화"><span class="dot"></span>강화</span>
+        <span id="updated">불러오는 중…</span>
+        <button class="refresh" id="reload" type="button">새로고침</button>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="tabs" role="group" aria-label="기관 선택">
+        <button type="button" data-office="" aria-pressed="true">전체</button>
+        <button type="button" data-office="김포" aria-pressed="false">김포</button>
+        <button type="button" data-office="강화" aria-pressed="false">강화</button>
+      </div>
+      <input type="search" id="q" placeholder="학교·직종 검색 (예: 기간제, 방과후, 조리)" aria-label="검색">
+      <label class="chk"><input type="checkbox" id="hideClosed"> 마감 지난 공고 숨기기</label>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div id="alert"></div>
+  <p class="summary" id="summary"></p>
+  <ul class="list" id="list"></ul>
+</main>
+<footer class="wrap">
+  자료: <a href="https://www.gpoe.kr/gpoe/na/ntt/selectNttList.do?mi=9406&bbsId=5218" target="_blank" rel="noopener">김포교육지원청 구인</a> ·
+  <a href="https://ganghwa.ice.go.kr/open/recruiting.asp" target="_blank" rel="noopener">강화교육지원청 구인</a><br>
+  GitHub Actions가 약 10분마다 두 게시판을 확인하고, 새 공고가 있을 때만 반영합니다(반영 후 1~2분 걸림). 이 페이지는 1분마다 새 자료를 확인합니다.
+  강화 공고는 원래 게시판에서 글 주소로 바로 열 수 없어, 글이 있는 목록 페이지로 연결됩니다.
+</footer>
+<script>
+const $ = s => document.querySelector(s);
+const state = { office: "", q: "", hideClosed: false, data: null, seen: new Set() };
+let firstLoad = true;
+
+function today() {
+  const d = new Date(Date.now() + 9 * 3600e3); // KST
+  return d.toISOString().slice(0, 10);
+}
+function dday(deadline) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(deadline || "")) return null;
+  const diff = Math.round((Date.parse(deadline) - Date.parse(today())) / 86400e3);
+  return diff;
+}
+function ago(iso) {
+  const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+  if (m < 1) return "방금";
+  if (m < 60) return m + "분 전";
+  if (m < 1440) return Math.floor(m / 60) + "시간 전";
+  return Math.floor(m / 1440) + "일 전";
+}
+function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+async function load() {
+  try {
+    const r = await fetch("data/jobs.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    if (!firstLoad && state.data) {
+      state.fresh = new Set(data.items.filter(i => !state.seen.has(i.id)).map(i => i.id));
+    }
+    data.items.forEach(i => state.seen.add(i.id));
+    state.data = data;
+    firstLoad = false;
+    render();
+  } catch (e) {
+    $("#updated").textContent = "자료를 불러오지 못했습니다";
+  }
+}
+
+function render() {
+  const d = state.data;
+  if (!d) return;
+  $("#updated").textContent = "마지막 변경 " + ago(d.updated);
+  $("#updated").title = new Date(d.updated).toLocaleString("ko-KR");
+  const bad = [];
+  for (const name of ["김포", "강화"]) {
+    const s = d.status[name] || {};
+    const el = $("#st-" + name + " .dot");
+    el.className = "dot " + (s.ok ? "ok" : "bad");
+    $("#st-" + name).title = s.ok ? `${s.count}건 정상 수집` : `수집 실패: ${s.error || ""}`;
+    if (s.ok === false) bad.push(name);
+  }
+  $("#alert").innerHTML = bad.length
+    ? `<div class="alert">${bad.join("·")} 게시판을 이번에 읽지 못해 이전에 받은 자료를 보여 드립니다.</div>` : "";
+
+  const q = state.q.trim().toLowerCase();
+  const t = today();
+  const items = d.items.filter(i =>
+    (!state.office || i.office === state.office) &&
+    (!q || (i.title + " " + i.org + " " + i.type).toLowerCase().includes(q)) &&
+    (!state.hideClosed || !(dday(i.deadline) < 0))
+  );
+  const counts = { 김포: 0, 강화: 0 };
+  items.forEach(i => counts[i.office]++);
+  $("#summary").textContent = `${items.length}건 (김포 ${counts.김포} · 강화 ${counts.강화}) · 오늘 올라온 공고 ${items.filter(i => i.posted === t).length}건`;
+
+  $("#list").innerHTML = items.length ? items.map(i => {
+    const dd = dday(i.deadline);
+    const isNew = i.posted === t || (state.fresh && state.fresh.has(i.id));
+    const ddTxt = dd === null ? "" :
+      dd < 0 ? `<span class="dday closed">마감 ${esc(i.deadline)}</span>` :
+      dd > 365 ? `<span>상시</span>` :
+      `<span class="dday">${dd === 0 ? "오늘 마감" : "D-" + dd} (${esc(i.deadline.slice(5))})</span>`;
+    return `<li class="job"><a href="${esc(i.url)}" target="_blank" rel="noopener">
+      <div class="row1"><span class="badge b-${esc(i.office)}">${esc(i.office)}</span>
+        ${isNew ? '<span class="badge b-new">NEW</span>' : ""}
+        ${i.type ? `<span class="badge b-type">${esc(i.type)}</span>` : ""}</div>
+      <div class="title">${esc(i.title)}</div>
+      <div class="row2">${i.org && i.office === "강화" ? `<span>${esc(i.org)}</span>` : ""}
+        <span>등록 ${esc(i.posted)}</span>${ddTxt}</div>
+    </a></li>`;
+  }).join("") : `<li class="empty">조건에 맞는 공고가 없습니다.</li>`;
+}
+
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  state.office = b.dataset.office; render();
+}));
+$("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
+$("#hideClosed").addEventListener("change", e => { state.hideClosed = e.target.checked; render(); });
+$("#reload").addEventListener("click", load);
+load();
+setInterval(load, 60000);
+setInterval(render, 30000);
+</script>
+</body>
+</html>

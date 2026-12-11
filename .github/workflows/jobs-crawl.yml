@@ -1,0 +1,41 @@
+name: 김포·강화 구인 공고 수집
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # 약 10분마다 (GitHub 사정에 따라 몇 분 늦을 수 있음)
+  workflow_dispatch:          # Actions 탭에서 "Run workflow"로 바로 실행
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jobs-crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r .github/jobs-crawler/requirements.txt
+
+      - name: 게시판 수집
+        run: python .github/jobs-crawler/crawl.py
+
+      - name: 바뀐 공고가 있으면 저장
+        run: |
+          git add jobs/data/jobs.json
+          if git diff --cached --quiet; then
+            echo "바뀐 공고 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "구인 공고 자동 갱신"
+          git pull --rebase -q
+          git push

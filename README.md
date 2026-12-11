@@ -24,3 +24,10 @@
 - 시트의 열 순서와 ID 칸은 바꾸지 마세요.
 - `Code.gs`를 고친 뒤에는 **배포 → 배포 관리 → 연필 → 새 버전 → 배포**를 누릅니다.
 - 비밀번호를 잊으면 프로젝트 설정 → 스크립트 속성에서 `ADMIN_HASH`를 삭제하고 `setup`을 다시 실행합니다.
+
+## 김포·강화 교육지원청 구인 모아보기
+
+- 주소: https://blluesky.github.io/changui-recruit/jobs/
+- `.github/workflows/jobs-crawl.yml`이 약 10분마다 `.github/jobs-crawler/crawl.py`를 실행해 김포·강화 교육지원청 구인 게시판의 최근 50건씩을 `jobs/data/jobs.json`에 저장합니다. 공고가 바뀔 때만 커밋합니다.
+- 바로 갱신하려면 **Actions → 김포·강화 구인 공고 수집 → Run workflow**를 누릅니다.
+- 강화 공고는 글 주소로 바로 열 수 없어 목록 페이지로 연결됩니다.
