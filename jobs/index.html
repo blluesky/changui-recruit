@@ -87,8 +87,7 @@
 <footer class="wrap">
   자료: <a href="https://www.gpoe.kr/gpoe/na/ntt/selectNttList.do?mi=9406&bbsId=5218" target="_blank" rel="noopener">김포교육지원청 구인</a> ·
   <a href="https://ganghwa.ice.go.kr/open/recruiting.asp" target="_blank" rel="noopener">강화교육지원청 구인</a><br>
-  페이지를 열 때와 새로고침을 누를 때, 그리고 열어 두면 3분마다 두 게시판의 최근 30건씩을 바로 읽어 옵니다.
-그보다 오래된 공고와 바로 읽기에 실패했을 때는 GitHub가 틈틈이 저장해 둔 자료를 보여 줍니다.
+  GitHub Actions가 5분마다 두 게시판을 확인하고, 새 공고가 있으면 1~2분 안에 이 페이지에 반영합니다. 열어 둔 페이지는 1분마다 새 자료를 확인합니다.
   강화 공고는 원래 게시판에서 글 주소로 바로 열 수 없어, 글이 있는 목록 페이지로 연결됩니다.
 </footer>
 <script>
@@ -116,148 +115,38 @@ function esc(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 
-// ── 실시간 수집: 브라우저가 공개 중계 서버를 거쳐 게시판을 직접 읽습니다 ──
-const PAGES_LIVE = 3; // 기관별로 실시간으로 읽을 페이지 수 (한 페이지 10건)
-const GIMPO_LIST = "https://www.gpoe.kr/gpoe/na/ntt/selectNttList.do?mi=9406&bbsId=5218";
-const GIMPO_VIEW = "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=";
-const GANGHWA_LIST = "https://ganghwa.ice.go.kr/open/recruiting.asp";
-const PROXIES = [
-  u => "https://corsproxy.io/?url=" + encodeURIComponent(u),
-  u => "https://api.codetabs.com/v1/proxy/?quest=" + encodeURIComponent(u),
-  u => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u),
-];
-let proxyIdx = 0; // 마지막으로 성공한 중계 서버부터 시도
-
-async function fetchText(url, encoding) {
-  let lastErr;
-  for (let k = 0; k < PROXIES.length; k++) {
-    const i = (proxyIdx + k) % PROXIES.length;
-    const ctrl = new AbortController();
-    const timer = setTimeout(() => ctrl.abort(), 10000);
-    try {
-      const r = await fetch(PROXIES[i](url), { signal: ctrl.signal, cache: "no-store" });
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      const text = new TextDecoder(encoding).decode(await r.arrayBuffer());
-      proxyIdx = i;
-      return text;
-    } catch (e) { lastErr = e; } finally { clearTimeout(timer); }
-  }
-  throw lastErr || new Error("중계 서버 연결 실패");
-}
-
-const clean = t => (t || "").replace(/\s+/g, " ").trim();
-function cellText(td) {
-  const c = td.cloneNode(true);
-  c.querySelectorAll("em.mTit, .sr-only").forEach(e => e.remove());
-  return clean(c.textContent);
-}
-
-async function liveGimpo() {
-  const out = [];
-  for (let page = 1; page <= PAGES_LIVE; page++) {
-    const html = await fetchText(GIMPO_LIST + "&currPage=" + page, "utf-8");
-    const doc = new DOMParser().parseFromString(html, "text/html");
-    for (const tr of doc.querySelectorAll("tbody tr")) {
-      const a = tr.querySelector("a.nttInfoBtn[data-id]");
-      const tds = [...tr.children].filter(e => e.tagName === "TD");
-      if (!a || tds.length < 6) continue;
-      const title = cellText(a);
-      const m = title.match(/^\[([^\]]+)\]/);
-      out.push({ id: "gimpo-" + a.dataset.id, office: "김포", no: clean(tds[0].textContent), title,
-        org: m ? m[1] : "", type: cellText(tds[4]), posted: cellText(tds[2]).replace(/\./g, "-"),
-        deadline: "", url: GIMPO_VIEW + a.dataset.id });
-    }
-  }
-  if (!out.length) throw new Error("게시글을 찾지 못함");
-  return out;
-}
-
-async function liveGanghwa() {
-  const out = [];
-  for (let page = 1; page <= PAGES_LIVE; page++) {
-    const html = await fetchText(GANGHWA_LIST + "?ptype=list&page=" + page, "euc-kr");
-    const doc = new DOMParser().parseFromString(html, "text/html");
-    for (const tr of doc.querySelectorAll("table.board tr")) {
-      const a = tr.querySelector('a[href*="act_view"]');
-      const tds = [...tr.children].filter(e => e.tagName === "TD");
-      if (!a || tds.length < 6) continue;
-      const m = a.getAttribute("href").match(/act_view\('[^']*','(\d+)'/);
-      if (!m) continue;
-      const c = a.cloneNode(true); c.querySelectorAll("span.new").forEach(e => e.remove());
-      let posted = clean(tds[4].textContent);
-      const pm = posted.match(/^(\d{2})\.(\d{2})\.(\d{2})$/);
-      if (pm) posted = `20${pm[1]}-${pm[2]}-${pm[3]}`;
-      out.push({ id: "ganghwa-" + m[1], office: "강화", no: clean(tds[0].textContent), title: clean(c.textContent),
-        org: clean(tds[2].textContent), type: "", posted, deadline: clean(tds[3].textContent),
-        url: `${GANGHWA_LIST}?ptype=list&page=${page}` });
-    }
-  }
-  if (!out.length) throw new Error("게시글을 찾지 못함");
-  return out;
-}
-
-// 저장본(data/jobs.json)을 먼저 보여 주고, 실시간으로 읽은 공고를 그 위에 덮어씁니다.
-let saved = null;
-const live = { 김포: null, 강화: null };   // {ok, items, at, error}
-let liveBusy = false;
-
-async function loadSaved() {
+async function load() {
   try {
     const r = await fetch("data/jobs.json?t=" + Date.now(), { cache: "no-store" });
-    if (r.ok) saved = await r.json();
-  } catch (e) {}
-}
-
-function merge() {
-  const byId = new Map();
-  for (const it of (saved?.items || [])) byId.set(it.id, it);
-  for (const name of ["김포", "강화"]) {
-    for (const it of (live[name]?.items || [])) {
-      const old = byId.get(it.id);
-      byId.set(it.id, { ...it, first_seen: old?.first_seen || new Date().toISOString() });
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    if (!firstLoad && state.data) {
+      state.fresh = new Set(data.items.filter(i => !state.seen.has(i.id)).map(i => i.id));
     }
+    data.items.forEach(i => state.seen.add(i.id));
+    state.data = data;
+    firstLoad = false;
+    render();
+  } catch (e) {
+    $("#updated").textContent = "자료를 불러오지 못했습니다";
   }
-  const items = [...byId.values()].sort((a, b) =>
-    (b.posted || "").localeCompare(a.posted || "") || Number(b.no) - Number(a.no));
-  if (state.data) state.fresh = new Set(items.filter(i => !state.seen.has(i.id)).map(i => i.id));
-  items.forEach(i => state.seen.add(i.id));
-  state.data = { items };
-  render();
-}
-
-async function load() {
-  if (liveBusy) return;
-  liveBusy = true;
-  $("#reload").disabled = true;
-  $("#updated").textContent = "게시판 읽는 중…";
-  await Promise.all([["김포", liveGimpo], ["강화", liveGanghwa]].map(async ([name, fn]) => {
-    try { live[name] = { ok: true, items: await fn(), at: Date.now() }; }
-    catch (e) { live[name] = { ...(live[name] || {}), ok: false, error: String(e.message || e) }; }
-    merge();
-  }));
-  liveBusy = false;
-  $("#reload").disabled = false;
-  render();
 }
 
 function render() {
   const d = state.data;
   if (!d) return;
-  if (!liveBusy) {
-    const ats = ["김포", "강화"].map(n => live[n]?.ok && live[n].at).filter(Boolean);
-    $("#updated").textContent = ats.length ? "실시간 확인 " + ago(new Date(Math.min(...ats)).toISOString())
-      : saved ? "저장본 " + ago(saved.updated) : "자료 없음";
-  }
+  $("#updated").textContent = "새 공고 반영 " + ago(d.updated);
+  $("#updated").title = new Date(d.updated).toLocaleString("ko-KR");
   const bad = [];
   for (const name of ["김포", "강화"]) {
-    const s = live[name];
+    const s = d.status[name] || {};
     const el = $("#st-" + name + " .dot");
-    el.className = "dot " + (s?.ok ? "ok" : s ? "bad" : "");
-    $("#st-" + name).title = s?.ok ? `실시간 ${s.items.length}건 확인` : s ? `실시간 읽기 실패: ${s.error}` : "읽는 중";
-    if (s && !s.ok) bad.push(name);
+    el.className = "dot " + (s.ok ? "ok" : "bad");
+    $("#st-" + name).title = s.ok ? `${s.count}건 정상 수집` : `수집 실패: ${s.error || ""}`;
+    if (s.ok === false) bad.push(name);
   }
   $("#alert").innerHTML = bad.length
-    ? `<div class="alert">${bad.join("·")} 게시판을 지금 바로 읽지 못해 ${saved ? "저장해 둔 자료(" + ago(saved.updated) + ")" : "이전 자료"}를 함께 보여 드립니다. 잠시 뒤 새로고침을 눌러 보세요.</div>` : "";
+    ? `<div class="alert">${bad.join("·")} 게시판을 이번에 읽지 못해 이전에 받은 자료를 보여 드립니다.</div>` : "";
 
   const q = state.q.trim().toLowerCase();
   const t = today();
@@ -295,8 +184,8 @@ document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click
 $("#q").addEventListener("input", e => { state.q = e.target.value; render(); });
 $("#hideClosed").addEventListener("change", e => { state.hideClosed = e.target.checked; render(); });
 $("#reload").addEventListener("click", load);
-loadSaved().then(() => { merge(); load(); });
-setInterval(load, 3 * 60000); // 열어 두면 3분마다 다시 읽기
+load();
+setInterval(load, 60000);
 setInterval(render, 30000);
 </script>
 </body>

@@ -1,12 +1,16 @@
 name: 김포·강화 구인 공고 수집
 
+# 한 번 실행되면 약 5시간 40분 동안 켜져 있으면서 5분마다 두 게시판을 확인하고,
+# 끝나기 직전에 자기 자신을 다시 실행해 계속 이어집니다.
+# GitHub 예약 실행(schedule)은 몇 시간씩 늦어질 수 있어, 이어 달리기가 끊겼을 때 다시 살리는 용도로만 둡니다.
 on:
   schedule:
-    - cron: "*/10 * * * *"   # 약 10분마다 (GitHub 사정에 따라 몇 분 늦을 수 있음)
-  workflow_dispatch:          # Actions 탭에서 "Run workflow"로 바로 실행
+    - cron: "17 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: jobs-crawl
@@ -15,6 +19,10 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      INTERVAL_SEC: 300      # 확인 간격 (5분)
+      RUN_MINUTES: 340       # 한 번 실행에서 반복할 시간
     steps:
       - uses: actions/checkout@v4
 
@@ -24,18 +32,24 @@ jobs:
 
       - run: pip install -r .github/jobs-crawler/requirements.txt
 
-      - name: 게시판 수집
-        run: python .github/jobs-crawler/crawl.py
-
-      - name: 바뀐 공고가 있으면 저장
+      - name: 5분마다 수집 반복
         run: |
-          git add jobs/data/jobs.json
-          if git diff --cached --quiet; then
-            echo "바뀐 공고 없음"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "구인 공고 자동 갱신"
-          git pull --rebase -q
-          git push
+          end=$(( $(date +%s) + RUN_MINUTES * 60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git pull --rebase -q || true
+            python .github/jobs-crawler/crawl.py || echo "이번 수집 실패, 다음에 다시 시도"
+            git add jobs/data/jobs.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "구인 공고 자동 갱신"
+              for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            fi
+            sleep "$INTERVAL_SEC"
+          done
+
+      - name: 다음 실행 이어 붙이기
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run jobs-crawl.yml --ref "${{ github.ref_name }}" -R "${{ github.repository }}"
