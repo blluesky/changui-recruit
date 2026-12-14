@@ -28,6 +28,7 @@
 ## 김포·강화 교육지원청 구인 모아보기
 
 - 주소: https://blluesky.github.io/changui-recruit/jobs/
-- `.github/workflows/jobs-crawl.yml`이 약 10분마다 `.github/jobs-crawler/crawl.py`를 실행해 김포·강화 교육지원청 구인 게시판의 최근 50건씩을 `jobs/data/jobs.json`에 저장합니다. 공고가 바뀔 때만 커밋합니다.
+- 페이지를 열면 브라우저가 공개 중계 서버(corsproxy.io 등)를 거쳐 두 게시판의 최근 30건씩을 바로 읽습니다. 열어 두면 3분마다 다시 읽습니다.
+- 보조로 `.github/workflows/jobs-crawl.yml`이 (GitHub 사정상 몇 시간에 한 번) `.github/jobs-crawler/crawl.py`를 실행해 김포·강화 교육지원청 구인 게시판의 최근 50건씩을 `jobs/data/jobs.json`에 저장합니다. 공고가 바뀔 때만 커밋합니다.
 - 바로 갱신하려면 **Actions → 김포·강화 구인 공고 수집 → Run workflow**를 누릅니다.
 - 강화 공고는 글 주소로 바로 열 수 없어 목록 페이지로 연결됩니다.
