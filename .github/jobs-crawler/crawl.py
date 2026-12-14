@@ -3,6 +3,7 @@ import json
 import re
 import sys
 import time
+from urllib.parse import urlencode
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -62,6 +63,14 @@ def crawl_gimpo():
     return items
 
 
+def ganghwa_search_url(raw_title):
+    """강화 게시판 제목 검색 주소. 원래 띄어쓰기를 그대로 써야 검색되며, 검색어는 20자까지입니다."""
+    # 대괄호·%·_ 는 게시판 검색에서 특수문자로 처리돼 검색이 안 되므로, 이들이 없는 가장 긴 부분을 씁니다.
+    part = max(re.split(r"[\[\]%_]", raw_title), key=lambda x: len(x.strip())).strip()
+    word = "".join(c for c in part if c.encode("cp949", "ignore"))[:20]
+    return GANGHWA_LIST + "?" + urlencode({"ptype": "list", "sfield": "제목", "sword": word}, encoding="cp949")
+
+
 def crawl_ganghwa():
     items = []
     for page in range(1, PAGES + 1):
@@ -95,8 +104,8 @@ def crawl_ganghwa():
                 "type": "",
                 "posted": posted,
                 "deadline": clean(tds[3].get_text()),
-                # 강화 게시판은 글 주소로 바로 열 수 없어 목록 페이지로 연결합니다.
-                "url": f"{GANGHWA_LIST}?ptype=list&page={page}",
+                # 강화 게시판은 글 주소로 바로 열 수 없어, 제목으로 검색한 목록(보통 그 글 하나)으로 연결합니다.
+                "url": ganghwa_search_url(a.get_text()),
             })
     return items
 
