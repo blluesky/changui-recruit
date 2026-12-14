@@ -1,25 +1,121 @@
 {
- "updated": "2026-12-14T05:20:49+09:00",
+ "updated": "2026-12-14T18:04:51+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-14T05:20:49+09:00"
+   "checked": "2026-12-14T18:04:51+09:00"
   },
   "강화": {
    "ok": false,
    "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-14T05:20:49+09:00",
+   "checked": "2026-12-14T18:04:51+09:00",
    "last_ok": "2026-12-13T14:31:42+09:00"
   }
  },
  "items": [
   {
+   "id": "gimpo-1151457",
+   "office": "김포",
+   "no": "2431",
+   "title": "[운양초]2027학년도 초등돌봄교실 단체활동 지도강사 공고",
+   "org": "운양초",
+   "type": "특기적성",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151457",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151431",
+   "office": "김포",
+   "no": "2430",
+   "title": "[금성초등학교병설유치원]2027학년 유치원 방과후 과정 특성화프로그램 강사 위탁 공고",
+   "org": "금성초등학교병설유치원",
+   "type": "기타",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151431",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151392",
+   "office": "김포",
+   "no": "2429",
+   "title": "새솔학교 방과후·돌봄 개인위탁 강사 2차 모집 공고",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151392",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151371",
+   "office": "김포",
+   "no": "2428",
+   "title": "[아리유치원] 방과후 과정 시간강사 채용 공고",
+   "org": "아리유치원",
+   "type": "유치원기간제",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151371",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151331",
+   "office": "김포",
+   "no": "2427",
+   "title": "(금란초등학교) 2027학년도 초등돌봄교실 특별활동 프로그램 지도강사 모집",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151331",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151321",
+   "office": "김포",
+   "no": "2426",
+   "title": "[운유초] 2027학년도 1, 2학년 놀이체육 강사 채용 공고",
+   "org": "운유초",
+   "type": "기타",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151321",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151293",
+   "office": "김포",
+   "no": "2425",
+   "title": "[통진고등학교]2027학년도 소인수강좌(공학 커뮤니케이션) 강사 채용 공고",
+   "org": "통진고등학교",
+   "type": "기타",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151293",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
+   "id": "gimpo-1151291",
+   "office": "김포",
+   "no": "2424",
+   "title": "[교육자원봉사자]은여울초등학교병설유치원 교육자원봉사자 모집",
+   "org": "교육자원봉사자",
+   "type": "기타",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151291",
+   "first_seen": "2026-12-14T18:04:51+09:00"
+  },
+  {
    "id": "gimpo-1151288",
    "office": "김포",
    "no": "2423",
-   "title": "[사우초] 초등 시간강사(5학년) 모십니다.",
-   "org": "사우초",
+   "title": "[마감] 사우초등학교 시간강사(5학년) 모십니다.",
+   "org": "마감",
    "type": "초등기간제",
    "posted": "2026-12-13",
    "deadline": "",
@@ -735,66 +831,6 @@
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
-   "id": "gimpo-1150206",
-   "office": "김포",
-   "no": "2381",
-   "title": "[푸른솔유치원] 2027학년도 특성화 프로그램 강사 위탁 공고",
-   "org": "푸른솔유치원",
-   "type": "특기적성",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150206",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150204",
-   "office": "김포",
-   "no": "2380",
-   "title": "[아리유치원]방과후 과정 시간제근무 기간제교사 채용 공고",
-   "org": "아리유치원",
-   "type": "유치원기간제",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150204",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150162",
-   "office": "김포",
-   "no": "2379",
-   "title": "[샘재유치원] 2027학년도 샘재유치원 특성화프로그램 강사 위탁 공고",
-   "org": "샘재유치원",
-   "type": "특기적성",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150162",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150091",
-   "office": "김포",
-   "no": "2378",
-   "title": "[김포금빛초]계약제교원(시간강사) 채용 1차 공고",
-   "org": "김포금빛초",
-   "type": "기타",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150091",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150062",
-   "office": "김포",
-   "no": "2377",
-   "title": "[양도초] 2026학년도 방과후·돌봄 특수교육대상학생 보조인력(자원봉사자) 모집",
-   "org": "양도초",
-   "type": "기타",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150062",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
    "id": "ganghwa-4265",
    "office": "강화",
    "no": "3181",
@@ -816,42 +852,6 @@
    "posted": "2026-12-03",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150044",
-   "office": "김포",
-   "no": "2376",
-   "title": "[신양초병설유치원] 2027학년도 유치원 방과후 특성화 프로그램 강사 (체육, 과학, 음악) 위탁 공고",
-   "org": "신양초병설유치원",
-   "type": "특기적성",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150044",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150021",
-   "office": "김포",
-   "no": "2375",
-   "title": "[통진초병설유치원] 2027학년도 유치원 특성화프로그램(음악) 강사 위탁 공고",
-   "org": "통진초병설유치원",
-   "type": "기타",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150021",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1149962",
-   "office": "김포",
-   "no": "2374",
-   "title": "[금파초등학교병설유치원] 2027학년도 유치원 특성화프로그램 강사 위탁 공고",
-   "org": "금파초등학교병설유치원",
-   "type": "특기적성",
-   "posted": "2026-12-02",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1149962",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
