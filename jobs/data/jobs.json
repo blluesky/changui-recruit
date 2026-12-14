@@ -1,19 +1,54 @@
 {
- "updated": "2026-12-14T18:04:51+09:00",
+ "updated": "2026-12-14T19:09:20+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-14T18:04:51+09:00"
+   "checked": "2026-12-14T19:09:20+09:00"
   },
   "강화": {
-   "ok": false,
-   "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-14T18:04:51+09:00",
-   "last_ok": "2026-12-13T14:31:42+09:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-12-14T19:09:20+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4286",
+   "office": "강화",
+   "no": "3202",
+   "title": "2027년 강화교육지원청 지방공무원 대체인력(운전직) 채용 공고",
+   "org": "행정지원과",
+   "type": "",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "first_seen": "2026-12-14T19:09:20+09:00"
+  },
+  {
+   "id": "ganghwa-4285",
+   "office": "강화",
+   "no": "3201",
+   "title": "내가초 2027학년도 초등 방과후·돌봄 개인위탁 외부강사 공고",
+   "org": "내가초등학교",
+   "type": "",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "first_seen": "2026-12-14T19:09:20+09:00"
+  },
+  {
+   "id": "ganghwa-4284",
+   "office": "강화",
+   "no": "3200",
+   "title": "2027학년도 갑룡초등학교병설유치원 특수종일제강사(기간제) 채용",
+   "org": "갑룡초등학교병설유치원",
+   "type": "",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "first_seen": "2026-12-14T19:09:20+09:00"
+  },
   {
    "id": "gimpo-1151457",
    "office": "김포",
@@ -491,7 +526,7 @@
    "type": "",
    "posted": "2026-12-09",
    "deadline": "2026-12-16",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -503,7 +538,7 @@
    "type": "",
    "posted": "2026-12-09",
    "deadline": "2026-12-18",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -575,7 +610,7 @@
    "type": "",
    "posted": "2026-12-08",
    "deadline": "2026-12-18",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -791,7 +826,7 @@
    "type": "",
    "posted": "2026-12-04",
    "deadline": "2026-12-14",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -839,7 +874,7 @@
    "type": "",
    "posted": "2026-12-03",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -851,7 +886,7 @@
    "type": "",
    "posted": "2026-12-03",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=2",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -947,7 +982,7 @@
    "type": "",
    "posted": "2026-11-30",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -959,7 +994,7 @@
    "type": "",
    "posted": "2026-11-27",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -971,7 +1006,7 @@
    "type": "",
    "posted": "2026-11-27",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=3",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -1067,7 +1102,7 @@
    "type": "",
    "posted": "2026-11-13",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -1079,7 +1114,7 @@
    "type": "",
    "posted": "2026-11-13",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -1091,7 +1126,7 @@
    "type": "",
    "posted": "2026-11-12",
    "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=4",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
@@ -1174,42 +1209,6 @@
    "org": "강화중학교",
    "type": "",
    "posted": "2026-10-19",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4234",
-   "office": "강화",
-   "no": "3152",
-   "title": "2026학년도 학생자율동아리 밴드부 베이스기타 지도강사 모집 재공고",
-   "org": "송해초등학교",
-   "type": "",
-   "posted": "2026-10-13",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4233",
-   "office": "강화",
-   "no": "3151",
-   "title": "2026학년도 강화중학교 기간제교원 채용 공고(과학)",
-   "org": "강화중학교",
-   "type": "",
-   "posted": "2026-10-12",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4232",
-   "office": "강화",
-   "no": "3150",
-   "title": "2026학년도 조산초등학교 특수학급 자원봉사자 위촉 공고",
-   "org": "조산초등학교",
-   "type": "",
-   "posted": "2026-10-08",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=5",
    "first_seen": "2026-12-11T15:22:01+09:00"
