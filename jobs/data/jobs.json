@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-15T11:07:41+09:00",
+ "updated": "2026-12-15T12:21:37+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T11:07:41+09:00"
+   "checked": "2026-12-15T12:21:37+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T11:07:41+09:00"
+   "checked": "2026-12-15T12:21:37+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4289",
+   "office": "강화",
+   "no": "3204",
+   "title": "2027학년도 하점초등학교 초등방과후, 돌봄 프로그램 개인위탁 외부강사 채용 공고",
+   "org": "화도초등학교",
+   "type": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-21",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C7%CF%C1%A1%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4",
+   "first_seen": "2026-12-15T12:21:37+09:00"
+  },
   {
    "id": "gimpo-1151525",
    "office": "김포",
@@ -1199,18 +1211,6 @@
    "posted": "2026-10-21",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED%B5%EE%C7%D0%B1%B3+",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4236",
-   "office": "강화",
-   "no": "3154",
-   "title": "화도초등학교 장애학생 지원인력(자원봉사자) 위촉 공고",
-   "org": "화도초등학교",
-   "type": "",
-   "posted": "2026-10-20",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C8%AD%B5%B5%C3%CA%B5%EE%C7%D0%B1%B3+%C0%E5%BE%D6%C7%D0%BB%FD+%C1%F6%BF%F8%C0%CE%B7%C2%28%C0%DA%BF%F8%BA%C0",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
