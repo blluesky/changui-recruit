@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-15T10:25:29+09:00",
+ "updated": "2026-12-15T11:07:41+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T10:25:29+09:00"
+   "checked": "2026-12-15T11:07:41+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T10:25:29+09:00"
+   "checked": "2026-12-15T11:07:41+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1151525",
+   "office": "김포",
+   "no": "2433",
+   "title": "[김포한가람초] 2027학년도 초등돌봄교실 특기적성강사 모집 재공고",
+   "org": "김포한가람초",
+   "type": "특기적성",
+   "posted": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151525",
+   "first_seen": "2026-12-15T11:07:41+09:00"
+  },
   {
    "id": "ganghwa-4287",
    "office": "강화",
@@ -863,18 +875,6 @@
    "posted": "2026-12-03",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150250",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150242",
-   "office": "김포",
-   "no": "2383",
-   "title": "[가현초병설유치원]2027학년도 특성화 프로그램 강사 공고",
-   "org": "가현초병설유치원",
-   "type": "특기적성",
-   "posted": "2026-12-03",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150242",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
