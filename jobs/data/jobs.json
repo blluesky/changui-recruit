@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-15T12:34:45+09:00",
+ "updated": "2026-12-15T13:48:23+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T12:34:45+09:00"
+   "checked": "2026-12-15T13:48:23+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T12:34:45+09:00"
+   "checked": "2026-12-15T13:48:23+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4290",
+   "office": "강화",
+   "no": "3205",
+   "title": "강남영상미디어고 지방공무원대체인력(시설관리실무원) 채용 공고-2명",
+   "org": "강남영상미디어고등학교",
+   "type": "",
+   "posted": "2026-12-15",
+   "deadline": "2026-12-21",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8%B4%EB%C3%BC%C0%CE%B7%C2%28%BD%C3",
+   "first_seen": "2026-12-15T13:48:23+09:00"
+  },
   {
    "id": "ganghwa-4289",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-10-26",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED+%C3%EB%BE%F7%C1%F6",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4237",
-   "office": "강화",
-   "no": "3155",
-   "title": "[긴급]2026학년도 강남영상미디어고등학교 취업지원관 채용",
-   "org": "강남영상미디어고등학교",
-   "type": "",
-   "posted": "2026-10-21",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED%B5%EE%C7%D0%B1%B3+",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
