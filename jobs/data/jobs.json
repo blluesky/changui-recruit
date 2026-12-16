@@ -1,19 +1,30 @@
 {
- "updated": "2026-12-15T23:41:39+09:00",
+ "updated": "2026-12-16T11:07:40+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-15T23:41:39+09:00"
+   "checked": "2026-12-16T11:07:40+09:00"
   },
   "강화": {
-   "ok": false,
-   "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-15T23:41:39+09:00",
-   "last_ok": "2026-12-15T15:34:25+09:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-12-16T11:07:40+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4291",
+   "office": "강화",
+   "no": "3206",
+   "title": "2027학년도 삼성초등학교 초등 방과후 프로그램 강사 채용 모집 공",
+   "org": "삼성초등학교",
+   "type": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%BB%EF%BC%BA%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE+%B9%E6%B0%FA",
+   "first_seen": "2026-12-16T11:07:40+09:00"
+  },
   {
    "id": "gimpo-1151588",
    "office": "김포",
@@ -442,7 +453,7 @@
    "org": "양사초등학교",
    "type": "",
    "posted": "2026-12-10",
-   "deadline": "2026-12-15",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%BE%E7%BB%E7%C3%CA+2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4+%B5%B9%BA%BD",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -706,7 +717,7 @@
    "org": "강남중학교",
    "type": "",
    "posted": "2026-12-08",
-   "deadline": "2026-12-15",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%B3%B2%C1%DF%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8%B4%EB%C3%BC%28%BD%C3%BC%B3%B0%FC%B8%AE%C1%F7%29",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -718,7 +729,7 @@
    "org": "갑룡초등학교",
    "type": "",
    "posted": "2026-12-08",
-   "deadline": "2026-12-15",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%A9%B7%E6%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8%B4%EB%C3%BC%C0%CE%B7%C2%28%BD%C3%BC%B3%B0%FC",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -742,7 +753,7 @@
    "org": "행정지원과",
    "type": "",
    "posted": "2026-12-08",
-   "deadline": "2026-12-15",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B9%E6%B0%FA%C8%C4%A1%A4%B5%B9%BA%BD+%B9%D7+%B9%E6%B0%FA%C8%C4",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -1200,18 +1211,6 @@
    "posted": "2026-11-02",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%BE%E7%B5%B5%C3%CA+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4+%B0%B3",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4238",
-   "office": "강화",
-   "no": "3156",
-   "title": "2026학년도 강남영상미디어고 취업지원관 채용 공고",
-   "org": "강남영상미디어고등학교",
-   "type": "",
-   "posted": "2026-10-26",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED+%C3%EB%BE%F7%C1%F6",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
