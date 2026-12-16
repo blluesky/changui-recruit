@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-16T16:40:19+09:00",
+ "updated": "2026-12-16T16:56:26+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T16:40:19+09:00"
+   "checked": "2026-12-16T16:56:26+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T16:40:19+09:00"
+   "checked": "2026-12-16T16:56:26+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4294",
+   "office": "강화",
+   "no": "3209",
+   "title": "2026학년도 초등 방과후·돌봄 개인위탁 겨울방학 외부강사 재공고 (제빵)",
+   "org": "교동초등학교",
+   "type": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-18",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4%A1%A4%B5%B9%BA%BD+%B0%B3%C0%CE",
+   "first_seen": "2026-12-16T16:56:26+09:00"
+  },
   {
    "id": "ganghwa-4293",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-11-12",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%B3%E2%B5%B5+%C7%D0%B1%B3%B9%FD%C0%CE+%BB%EF%B7%AE%C7%D0%BF%F8+%C7%D1%B1%B9%B1%DB",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4241",
-   "office": "강화",
-   "no": "3159",
-   "title": "한국글로벌셰프고등학교 기간제근로자(조리종사원) 채용 공고",
-   "org": "한국글로벌셰프고등학교",
-   "type": "",
-   "posted": "2026-11-11",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C7%D1%B1%B9%B1%DB%B7%CE%B9%FA%BC%CE%C7%C1%B0%ED%B5%EE%C7%D0%B1%B3+%B1%E2%B0%A3%C1%A6%B1%D9%B7%CE%C0%DA%28%C1%B6",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
