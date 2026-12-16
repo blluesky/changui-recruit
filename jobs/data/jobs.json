@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-16T16:56:26+09:00",
+ "updated": "2026-12-16T17:43:05+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T16:56:26+09:00"
+   "checked": "2026-12-16T17:43:05+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T16:56:26+09:00"
+   "checked": "2026-12-16T17:43:05+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4295",
+   "office": "강화",
+   "no": "3210",
+   "title": "2027학년도 초등돌봄교실 단체활동 프로그램 외부강사 공고",
+   "org": "선원초등학교",
+   "type": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE%B5%B9%BA%BD%B1%B3%BD%C7+%B4%DC%C3%BC%C8%B0%B5%BF+",
+   "first_seen": "2026-12-16T17:43:05+09:00"
+  },
   {
    "id": "ganghwa-4294",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-11-13",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%B0%E8%BE%E0%C1%A6%B1%B3%BF%F8%28%C7%D0%B1%B3%C6%F8%B7%C2+%C3%A5%C0%D3",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4242",
-   "office": "강화",
-   "no": "3160",
-   "title": "2026년도 학교법인 삼량학원 한국글로벌셰프고등학교 사무직원(시설관리직 9급) 공개경쟁채용시험 공고(2차)",
-   "org": "한국글로벌셰프고등학교",
-   "type": "",
-   "posted": "2026-11-12",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%B3%E2%B5%B5+%C7%D0%B1%B3%B9%FD%C0%CE+%BB%EF%B7%AE%C7%D0%BF%F8+%C7%D1%B1%B9%B1%DB",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
