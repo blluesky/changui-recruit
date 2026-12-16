@@ -1,18 +1,42 @@
 {
- "updated": "2026-12-16T11:07:40+09:00",
+ "updated": "2026-12-16T14:48:07+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T11:07:40+09:00"
+   "checked": "2026-12-16T14:48:07+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T11:07:40+09:00"
+   "checked": "2026-12-16T14:48:07+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1151700",
+   "office": "김포",
+   "no": "2436",
+   "title": "<김포금빛초>2027학년도 초등돌봄교실 특기적성 강사 모집 공고",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-16",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151700",
+   "first_seen": "2026-12-16T14:48:07+09:00"
+  },
+  {
+   "id": "ganghwa-4292",
+   "office": "강화",
+   "no": "3207",
+   "title": "대월초 2026학년도 겨울방학캠프 프로그램 및 2027학년도 초등방과후돌봄 개인위탁 외부강사 모집공고",
+   "org": "대월초등학교",
+   "type": "",
+   "posted": "2026-12-16",
+   "deadline": "2026-12-22",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B4%EB%BF%F9%C3%CA+2026%C7%D0%B3%E2%B5%B5+%B0%DC%BF%EF%B9%E6%C7%D0%C4%B7%C7%C1+%C7%C1",
+   "first_seen": "2026-12-16T14:48:07+09:00"
+  },
   {
    "id": "ganghwa-4291",
    "office": "강화",
@@ -854,18 +878,6 @@
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
-   "id": "gimpo-1150282",
-   "office": "김포",
-   "no": "2386",
-   "title": "[유현초] 2027 유현초등학교 수익자방과후(오케스트라) 개인위탁 외부강사 공고",
-   "org": "유현초",
-   "type": "특기적성",
-   "posted": "2026-12-04",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150282",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
    "id": "ganghwa-4269",
    "office": "강화",
    "no": "3185",
@@ -1199,18 +1211,6 @@
    "posted": "2026-11-09",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4%A1%A4%B5%B9%BA%BD+%B0%B3%C0%CE%C0%A7%C5%B9+",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4239",
-   "office": "강화",
-   "no": "3157",
-   "title": "2027학년도 양도초 초등 방과후 개인위탁강사 공고",
-   "org": "양도초등학교",
-   "type": "",
-   "posted": "2026-11-02",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%BE%E7%B5%B5%C3%CA+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4+%B0%B3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
