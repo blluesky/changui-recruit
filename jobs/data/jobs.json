@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-16T22:34:07+09:00",
+ "updated": "2026-12-17T04:15:45+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-16T22:34:07+09:00"
+   "checked": "2026-12-17T04:15:45+09:00"
   },
   "강화": {
-   "ok": false,
-   "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-16T22:34:07+09:00",
-   "last_ok": "2026-12-16T18:19:24+09:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-12-17T04:15:45+09:00"
   }
  },
  "items": [
@@ -466,7 +465,7 @@
    "org": "교동초등학교",
    "type": "",
    "posted": "2026-12-11",
-   "deadline": "2026-12-16",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B1%B3%B5%BF%C3%CA+2027%B3%E2+%B1%B3%B5%BF%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -478,7 +477,7 @@
    "org": "교동초등학교",
    "type": "",
    "posted": "2026-12-11",
-   "deadline": "2026-12-16",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B1%B3%B5%BF%C3%CA+2027%B3%E2+1~6%BF%F9+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
@@ -742,7 +741,7 @@
    "org": "강화초등학교",
    "type": "",
    "posted": "2026-12-09",
-   "deadline": "2026-12-16",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%C8%AD%C3%CA%B5%EE%C7%D0%B1%B3+2027%B3%E2+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
