@@ -1,18 +1,42 @@
 {
- "updated": "2026-12-17T12:28:44+09:00",
+ "updated": "2026-12-17T12:39:56+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T12:28:44+09:00"
+   "checked": "2026-12-17T12:39:56+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T12:28:44+09:00"
+   "checked": "2026-12-17T12:39:56+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4301",
+   "office": "강화",
+   "no": "3216",
+   "title": "2027학년도 강화초등학교 늘품꿈터 봉사자 위촉 모집 공고",
+   "org": "강화초등학교",
+   "type": "",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-22",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B0%AD%C8%AD%C3%CA%B5%EE%C7%D0%B1%B3+%B4%C3%C7%B0%B2%DE%C5%CD+",
+   "first_seen": "2026-12-17T12:39:56+09:00"
+  },
+  {
+   "id": "ganghwa-4300",
+   "office": "강화",
+   "no": "3215",
+   "title": "강화초등학교 오후돌봄교실 특기적성외부강사 모집 공고(중창부, 창의미술부, 수어부)",
+   "org": "강화초등학교",
+   "type": "",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-22",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%C8%AD%C3%CA%B5%EE%C7%D0%B1%B3+%BF%C0%C8%C4%B5%B9%BA%BD%B1%B3%BD%C7+%C6%AF%B1%E2%C0%FB%BC%BA%BF%DC%BA%CE",
+   "first_seen": "2026-12-17T12:39:56+09:00"
+  },
   {
    "id": "ganghwa-4299",
    "office": "강화",
@@ -1187,30 +1211,6 @@
    "posted": "2026-11-23",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%C8%AD%C1%DF%C7%D0%B1%B3+%B1%B9%BE%EE+%BD%C3%B0%A3%B0%AD",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4248",
-   "office": "강화",
-   "no": "3166",
-   "title": "송해초등학교 시설관리실무원(지방공무원 대체) 채용 공고",
-   "org": "송해초등학교",
-   "type": "",
-   "posted": "2026-11-23",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%BC%DB%C7%D8%C3%CA%B5%EE%C7%D0%B1%B3+%BD%C3%BC%B3%B0%FC%B8%AE%BD%C7%B9%AB%BF%F8%28%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4247",
-   "office": "강화",
-   "no": "3165",
-   "title": "명신초등학교 계약제교원(학교폭력 책임교사 수업 지원 시간강사) 모집 공고(2차)",
-   "org": "명신초등학교",
-   "type": "",
-   "posted": "2026-11-19",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%B0%E8%BE%E0%C1%A6%B1%B3%BF%F8%28%C7%D0%B1%B3%C6%F8%B7%C2+%C3%A5%C0%D3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
