@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-17T10:18:29+09:00",
+ "updated": "2026-12-17T10:34:17+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T10:18:29+09:00"
+   "checked": "2026-12-17T10:34:17+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T10:18:29+09:00"
+   "checked": "2026-12-17T10:34:17+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4299",
+   "office": "강화",
+   "no": "3214",
+   "title": "2026학년도 겨울방학 및 2027학년도 방과후.돌봄 프로그램 외부강사 모집 공고",
+   "org": "불은초등학교",
+   "type": "",
+   "posted": "2026-12-17",
+   "deadline": "2026-12-23",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%DC%BF%EF%B9%E6%C7%D0+%B9%D7+2027%C7%D0",
+   "first_seen": "2026-12-17T10:34:17+09:00"
+  },
   {
    "id": "ganghwa-4298",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-11-19",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%B0%E8%BE%E0%C1%A6%B1%B3%BF%F8%28%C7%D0%B1%B3%C6%F8%B7%C2+%C3%A5%C0%D3",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4246",
-   "office": "강화",
-   "no": "3164",
-   "title": "2026학년도 초등 방과후·돌봄 개인위탁 겨울방학 외부강사 재공고(제빵)",
-   "org": "교동초등학교",
-   "type": "",
-   "posted": "2026-11-18",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4%A1%A4%B5%B9%BA%BD+%B0%B3%C0%CE",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
