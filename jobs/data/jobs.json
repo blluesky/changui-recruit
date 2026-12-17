@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17T12:39:56+09:00",
+ "updated": "2026-12-17T12:45:13+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T12:39:56+09:00"
+   "checked": "2026-12-17T12:45:13+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-17T12:39:56+09:00"
+   "checked": "2026-12-17T12:45:13+09:00"
   }
  },
  "items": [
@@ -29,12 +29,12 @@
    "id": "ganghwa-4300",
    "office": "강화",
    "no": "3215",
-   "title": "강화초등학교 오후돌봄교실 특기적성외부강사 모집 공고(중창부, 창의미술부, 수어부)",
+   "title": "2027학년도 강화초등학교 오후돌봄교실 특기적성외부강사 모집 공고(중창부, 창의미술부, 수어부)",
    "org": "강화초등학교",
    "type": "",
    "posted": "2026-12-17",
    "deadline": "2026-12-22",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%C8%AD%C3%CA%B5%EE%C7%D0%B1%B3+%BF%C0%C8%C4%B5%B9%BA%BD%B1%B3%BD%C7+%C6%AF%B1%E2%C0%FB%BC%BA%BF%DC%BA%CE",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B0%AD%C8%AD%C3%CA%B5%EE%C7%D0%B1%B3+%BF%C0%C8%C4%B5%B9%BA%BD%B1%B3",
    "first_seen": "2026-12-17T12:39:56+09:00"
   },
   {
