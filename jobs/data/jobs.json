@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-18T08:58:27+09:00",
+ "updated": "2026-12-18T09:30:50+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T08:58:27+09:00"
+   "checked": "2026-12-18T09:30:50+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T08:58:27+09:00"
+   "checked": "2026-12-18T09:30:50+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1151901",
+   "office": "김포",
+   "no": "2450",
+   "title": "[청수초] 2027학년도 방과후프로그램 개인위탁 강사 채용 공고",
+   "org": "청수초",
+   "type": "특기적성",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151901",
+   "first_seen": "2026-12-18T09:30:50+09:00"
+  },
   {
    "id": "gimpo-1151869",
    "office": "김포",
@@ -756,18 +768,6 @@
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%BA%B4%BC%B3%C0%AF%C4%A1%BF%F8",
    "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150885",
-   "office": "김포",
-   "no": "2400",
-   "title": "[김포과학기술고등학교] 시간제강사(미술) 채용",
-   "org": "김포과학기술고등학교",
-   "type": "기타",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150885",
-   "first_seen": "2026-12-17T17:46:06+09:00"
   },
   {
    "id": "gimpo-1150961",
