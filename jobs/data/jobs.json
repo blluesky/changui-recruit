@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-18T13:13:18+09:00",
+ "updated": "2026-12-18T16:01:42+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T13:13:18+09:00"
+   "checked": "2026-12-18T16:01:42+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T13:13:18+09:00"
+   "checked": "2026-12-18T16:01:42+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152019",
+   "office": "김포",
+   "no": "2452",
+   "title": "(나비초)2027학년도 나비초 돌봄교실 특기적성 강사 모집 공고(미술)",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152019",
+   "first_seen": "2026-12-18T16:01:42+09:00"
+  },
   {
    "id": "gimpo-1151918",
    "office": "김포",
@@ -875,18 +887,6 @@
    "posted": "2026-12-09",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150914",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150903",
-   "office": "김포",
-   "no": "2402",
-   "title": "(고촌초병설유치원)2026학년도 김포고촌초등학교병설유치원 교육자원봉사자 모집",
-   "org": "",
-   "type": "기타",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150903",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
