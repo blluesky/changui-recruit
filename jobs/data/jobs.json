@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-18T09:30:50+09:00",
+ "updated": "2026-12-18T10:28:38+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T09:30:50+09:00"
+   "checked": "2026-12-18T10:28:38+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-18T09:30:50+09:00"
+   "checked": "2026-12-18T10:28:38+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1151918",
+   "office": "김포",
+   "no": "2451",
+   "title": "[김포한가람유]유치원 기간제교원(시간강사)채용공고",
+   "org": "김포한가람유",
+   "type": "유치원기간제",
+   "posted": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151918",
+   "first_seen": "2026-12-18T10:28:38+09:00"
+  },
   {
    "id": "gimpo-1151901",
    "office": "김포",
@@ -875,18 +887,6 @@
    "posted": "2026-12-09",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150903",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150902",
-   "office": "김포",
-   "no": "2401",
-   "title": "(고촌초병설유치원) 2027학년도 고촌초병설유치원 방과후 과정 특성화프로그램 강사 위탁 공고",
-   "org": "",
-   "type": "특기적성",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150902",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
