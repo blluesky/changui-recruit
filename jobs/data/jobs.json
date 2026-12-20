@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-20T15:40:25+09:00",
+ "updated": "2026-12-21T08:38:23+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-20T15:40:25+09:00"
+   "checked": "2026-12-21T08:38:23+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-20T15:40:25+09:00"
+   "checked": "2026-12-21T08:38:23+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152064",
+   "office": "김포",
+   "no": "2455",
+   "title": "[통진고]2027학년도 기간제교원(지구과학, 체육, 정보컴퓨터, 일반사회, 미술, 통합과학, 역사, 생명과학, 통합사회, 상업정보, 특수, 수학) 채용 공고",
+   "org": "통진고",
+   "type": "중등기간제",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152064",
+   "first_seen": "2026-12-21T08:38:23+09:00"
+  },
   {
    "id": "gimpo-1152050",
    "office": "김포",
@@ -887,18 +899,6 @@
    "posted": "2026-12-09",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150940",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150923",
-   "office": "김포",
-   "no": "2405",
-   "title": "2027학년도 유치원 방과후 특성화프로그램 강사 위탁 공고",
-   "org": "",
-   "type": "특기적성",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150923",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
