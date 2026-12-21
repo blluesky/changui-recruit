@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-21T11:21:38+09:00",
+ "updated": "2026-12-21T11:28:48+09:00",
  "status": {
   "김포": {
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.gpoe.kr', port=443): Read timed out. (read timeout=30)",
-   "checked": "2026-12-21T11:21:38+09:00",
-   "last_ok": "2026-12-21T11:16:11+09:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-12-21T11:28:48+09:00"
   },
   "강화": {
    "ok": false,
    "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-21T11:21:38+09:00",
+   "checked": "2026-12-21T11:28:48+09:00",
    "last_ok": "2026-12-21T10:28:17+09:00"
   }
  },
