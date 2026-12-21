@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-21T23:37:39+09:00",
+ "updated": "2026-12-22T00:03:56+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T23:37:39+09:00"
+   "checked": "2026-12-22T00:03:56+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T23:37:39+09:00"
+   "checked": "2026-12-22T00:03:56+09:00"
   }
  },
  "items": [
@@ -573,7 +573,7 @@
    "org": "강남영상미디어고등학교",
    "type": "",
    "posted": "2026-12-15",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%B3%B2%BF%B5%BB%F3%B9%CC%B5%F0%BE%EE%B0%ED+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8%B4%EB%C3%BC%C0%CE%B7%C2%28%BD%C3",
    "first_seen": "2026-12-15T13:48:23+09:00"
   },
@@ -585,7 +585,7 @@
    "org": "화도초등학교",
    "type": "",
    "posted": "2026-12-15",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C8%AD%B5%B5%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4",
    "first_seen": "2026-12-15T12:21:37+09:00"
   },
@@ -609,7 +609,7 @@
    "org": "하점초등학교",
    "type": "",
    "posted": "2026-12-15",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C7%CF%C1%A1%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4",
    "first_seen": "2026-12-15T10:25:29+09:00"
   },
@@ -633,7 +633,7 @@
    "org": "행정지원과",
    "type": "",
    "posted": "2026-12-14",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%B0%AD%C8%AD%B1%B3%C0%B0%C1%F6%BF%F8%C3%BB+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+",
    "first_seen": "2026-12-14T19:09:20+09:00"
   },
@@ -645,7 +645,7 @@
    "org": "내가초등학교",
    "type": "",
    "posted": "2026-12-14",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B3%BB%B0%A1%C3%CA+2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4%A1%A4%B5%B9",
    "first_seen": "2026-12-14T19:09:20+09:00"
   },
@@ -657,7 +657,7 @@
    "org": "갑룡초등학교병설유치원",
    "type": "",
    "posted": "2026-12-14",
-   "deadline": "2026-12-21",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B0%A9%B7%E6%C3%CA%B5%EE%C7%D0%B1%B3%BA%B4%BC%B3%C0%AF%C4%A1%BF%F8+",
    "first_seen": "2026-12-14T19:09:20+09:00"
   },
