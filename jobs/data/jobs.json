@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-21T08:38:23+09:00",
+ "updated": "2026-12-21T09:51:08+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T08:38:23+09:00"
+   "checked": "2026-12-21T09:51:08+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T08:38:23+09:00"
+   "checked": "2026-12-21T09:51:08+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152101",
+   "office": "김포",
+   "no": "2456",
+   "title": "금성초등학교 학생보호인력(학교안전지킴이) 자원봉사자 모집 공고",
+   "org": "",
+   "type": "기타",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152101",
+   "first_seen": "2026-12-21T09:51:08+09:00"
+  },
   {
    "id": "gimpo-1152064",
    "office": "김포",
@@ -887,18 +899,6 @@
    "posted": "2026-12-09",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150949",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150940",
-   "office": "김포",
-   "no": "2406",
-   "title": "[솔터초] 2027학년도 초등돌봄교실 특기적성 프로그램 강사 채용 공고",
-   "org": "솔터초",
-   "type": "특기적성",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150940",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
