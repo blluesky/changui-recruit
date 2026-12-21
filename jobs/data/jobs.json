@@ -1,19 +1,42 @@
 {
- "updated": "2026-12-21T16:38:17+09:00",
+ "updated": "2026-12-21T16:54:51+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T16:38:17+09:00"
+   "checked": "2026-12-21T16:54:51+09:00"
   },
   "강화": {
-   "ok": false,
-   "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-21T16:38:17+09:00",
-   "last_ok": "2026-12-21T10:28:17+09:00"
+   "ok": true,
+   "count": 50,
+   "checked": "2026-12-21T16:54:51+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4305",
+   "office": "강화",
+   "no": "3220",
+   "title": "2027학년도 동광중학교 기간제 교사(국어과) 채용",
+   "org": "동광중학교",
+   "type": "",
+   "posted": "2026-12-21",
+   "deadline": "2026-12-24",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B5%BF%B1%A4%C1%DF%C7%D0%B1%B3+%B1%E2%B0%A3%C1%A6+%B1%B3%BB%E7",
+   "first_seen": "2026-12-21T16:54:51+09:00"
+  },
+  {
+   "id": "ganghwa-4304",
+   "office": "강화",
+   "no": "3219",
+   "title": "길상초등학교 2027학년도 초등 방과후·돌봄 프로그램 개인위탁 외부강사 모집 재공고",
+   "org": "길상초등학교",
+   "type": "",
+   "posted": "2026-12-21",
+   "deadline": "2026-12-24",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B1%E6%BB%F3%C3%CA%B5%EE%C7%D0%B1%B3+2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE+%B9%E6%B0%FA",
+   "first_seen": "2026-12-21T16:54:51+09:00"
+  },
   {
    "id": "gimpo-1152228",
    "office": "김포",
@@ -1188,30 +1211,6 @@
    "posted": "2026-11-27",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B3%BB%B0%A1%C3%CA%B5%EE%C7%D0%B1%B3+%B4%C3%C7%B0%B2%DE%C5%CD+%B9%D7+%C6%AF%BC%F6%B1%B3%C0%B0%B4%EB%BB%F3",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4252",
-   "office": "강화",
-   "no": "3170",
-   "title": "2027년 합일초등학교 지방공무원 대체인력(시설관리직) 채용 공고",
-   "org": "합일초등학교",
-   "type": "",
-   "posted": "2026-11-27",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%C7%D5%C0%CF%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4251",
-   "office": "강화",
-   "no": "3169",
-   "title": "화도초등학교 지방공무원 대체인력(시설관리직 대체) 기간제 채용 공고",
-   "org": "화도초등학교",
-   "type": "",
-   "posted": "2026-11-26",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C8%AD%B5%B5%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB%C3%BC%C0%CE%B7%C2%28%BD%C3%BC%B3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
