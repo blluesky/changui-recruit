@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-21T16:54:51+09:00",
+ "updated": "2026-12-21T17:15:58+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T16:54:51+09:00"
+   "checked": "2026-12-21T17:15:58+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T16:54:51+09:00"
+   "checked": "2026-12-21T17:15:58+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152235",
+   "office": "김포",
+   "no": "2464",
+   "title": "[하성초등학교병설유치원]2027학년도 유치원 방과후 과정 특성화프로그램 강사 채용 공고",
+   "org": "하성초등학교병설유치원",
+   "type": "기타",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152235",
+   "first_seen": "2026-12-21T17:15:58+09:00"
+  },
   {
    "id": "ganghwa-4305",
    "office": "강화",
@@ -899,18 +911,6 @@
    "posted": "2026-12-10",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151022",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1151012",
-   "office": "김포",
-   "no": "2414",
-   "title": "2027학년도 신곡초등학교 수익자 방과후 강사 모집 3차 재공고",
-   "org": "",
-   "type": "특기적성",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151012",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
