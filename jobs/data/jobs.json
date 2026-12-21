@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-21T15:33:08+09:00",
+ "updated": "2026-12-21T16:16:33+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T15:33:08+09:00"
+   "checked": "2026-12-21T16:16:33+09:00"
   },
   "강화": {
    "ok": false,
    "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-21T15:33:08+09:00",
+   "checked": "2026-12-21T16:16:33+09:00",
    "last_ok": "2026-12-21T10:28:17+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152219",
+   "office": "김포",
+   "no": "2462",
+   "title": "【장기중학교】2026학년도 12. 28.자 계약제교원(강사_중국어)) 채용 공고",
+   "org": "",
+   "type": "중등기간제",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152219",
+   "first_seen": "2026-12-21T16:16:33+09:00"
+  },
   {
    "id": "gimpo-1152201",
    "office": "김포",
@@ -876,18 +888,6 @@
    "posted": "2026-12-10",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151009",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150990",
-   "office": "김포",
-   "no": "2412",
-   "title": "(김포가온유)2026 유치원 시간강사 채용 공고",
-   "org": "",
-   "type": "유치원기간제",
-   "posted": "2026-12-10",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150990",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
