@@ -1,19 +1,31 @@
 {
- "updated": "2026-12-21T11:28:48+09:00",
+ "updated": "2026-12-21T11:45:03+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-21T11:28:48+09:00"
+   "checked": "2026-12-21T11:45:03+09:00"
   },
   "강화": {
    "ok": false,
    "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
-   "checked": "2026-12-21T11:28:48+09:00",
+   "checked": "2026-12-21T11:45:03+09:00",
    "last_ok": "2026-12-21T10:28:17+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152137",
+   "office": "김포",
+   "no": "2459",
+   "title": "[보름초] 2027학년도 초등돌봄교실 프로그램 외부강사 모집 공고",
+   "org": "보름초",
+   "type": "특기적성",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152137",
+   "first_seen": "2026-12-21T11:45:03+09:00"
+  },
   {
    "id": "gimpo-1152129",
    "office": "김포",
@@ -900,18 +912,6 @@
    "posted": "2026-12-09",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150961",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "gimpo-1150960",
-   "office": "김포",
-   "no": "2409",
-   "title": "[물빛유치원]2027학년도 물빛유치원 특성화프로그램 강사 위탁 공고",
-   "org": "물빛유치원",
-   "type": "특기적성",
-   "posted": "2026-12-09",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1150960",
    "first_seen": "2026-12-11T15:22:01+09:00"
   },
   {
