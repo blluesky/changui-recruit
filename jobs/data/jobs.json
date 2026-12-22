@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-22T15:04:31+09:00",
+ "updated": "2026-12-22T15:25:54+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-22T15:04:31+09:00"
+   "checked": "2026-12-22T15:25:54+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-22T15:04:31+09:00"
+   "checked": "2026-12-22T15:25:54+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4309",
+   "office": "강화",
+   "no": "3224",
+   "title": "2027학년도 명신초등학교 초등 방과후·돌봄 프로그램 개인위탁 외부강사 공고",
+   "org": "명신초등학교",
+   "type": "",
+   "posted": "2026-12-22",
+   "deadline": "2026-12-28",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE+%B9%E6%B0%FA",
+   "first_seen": "2026-12-22T15:25:54+09:00"
+  },
   {
    "id": "gimpo-1152369",
    "office": "김포",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-01",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB%C3%BC+%C0%CE%B7%C2%28%BD%C3%BC%B3%B0%FC%B8%AE%C1%F7+%B4%EB%C3%BC",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4256",
-   "office": "강화",
-   "no": "3174",
-   "title": "2026학년도 강화중학교 도덕 시간강사 채용 공고",
-   "org": "강화중학교",
-   "type": "",
-   "posted": "2026-11-30",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2026%C7%D0%B3%E2%B5%B5+%B0%AD%C8%AD%C1%DF%C7%D0%B1%B3+%B5%B5%B4%F6+%BD%C3%B0%A3%B0%AD",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
