@@ -1,18 +1,42 @@
 {
- "updated": "2026-12-23T14:21:44+09:00",
+ "updated": "2026-12-23T14:59:02+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T14:21:44+09:00"
+   "checked": "2026-12-23T14:59:02+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T14:21:44+09:00"
+   "checked": "2026-12-23T14:59:02+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152538",
+   "office": "김포",
+   "no": "2472",
+   "title": "[감정초] 2027학년도 수익자 방과후 프로그램 개인위탁 외부강사 채용공고",
+   "org": "감정초",
+   "type": "특기적성",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152538",
+   "first_seen": "2026-12-23T14:59:02+09:00"
+  },
+  {
+   "id": "ganghwa-4313",
+   "office": "강화",
+   "no": "3228",
+   "title": "2027학년도 덕신고등학교 계약제 교원 초빙 공고 (음악,국어,생명과학)",
+   "org": "덕신고등학교",
+   "type": "",
+   "posted": "2026-12-23",
+   "deadline": "2027-01-05",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B4%F6%BD%C5%B0%ED%B5%EE%C7%D0%B1%B3+%B0%E8%BE%E0%C1%A6+%B1%B3",
+   "first_seen": "2026-12-23T14:59:02+09:00"
+  },
   {
    "id": "gimpo-1152526",
    "office": "김포",
@@ -938,18 +962,6 @@
    "first_seen": "2026-12-13T14:31:42+09:00"
   },
   {
-   "id": "gimpo-1151265",
-   "office": "김포",
-   "no": "2422",
-   "title": "[걸포초] 2027학년도 예술중점학교(음악-바이올린, 리코더, 우쿨렐레, 장구) 강사 구인",
-   "org": "걸포초",
-   "type": "기타",
-   "posted": "2026-12-11",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151265",
-   "first_seen": "2026-12-12T08:50:58+09:00"
-  },
-  {
    "id": "ganghwa-4283",
    "office": "강화",
    "no": "3199",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-02",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4261",
-   "office": "강화",
-   "no": "3178",
-   "title": "강서중학교 지방공무원 대체인력(시설관리실무원) 채용 공고",
-   "org": "강서중학교",
-   "type": "",
-   "posted": "2026-12-02",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%B0%AD%BC%AD%C1%DF%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB%C3%BC%C0%CE%B7%C2%28%BD%C3%BC%B3%B0%FC",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
