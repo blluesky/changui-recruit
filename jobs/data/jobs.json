@@ -1,18 +1,42 @@
 {
- "updated": "2026-12-23T15:40:48+09:00",
+ "updated": "2026-12-23T15:46:02+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T15:40:48+09:00"
+   "checked": "2026-12-23T15:46:02+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-23T15:40:48+09:00"
+   "checked": "2026-12-23T15:46:02+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152549",
+   "office": "김포",
+   "no": "2474",
+   "title": "2026학년도 김포외국어고등학교 시간강사 (중국어, 체육, 음악, 총 3명) 채용 공고 (1차)",
+   "org": "",
+   "type": "중등기간제",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152549",
+   "first_seen": "2026-12-23T15:46:02+09:00"
+  },
+  {
+   "id": "gimpo-1152548",
+   "office": "김포",
+   "no": "2473",
+   "title": "2026학년도 김포외국어고등학교 기간제교사 (수학, 진로, 일본어, 사회, 정보, 총 6명) 채용 공고 (1차)",
+   "org": "",
+   "type": "중등기간제",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152548",
+   "first_seen": "2026-12-23T15:46:02+09:00"
+  },
   {
    "id": "gimpo-1152538",
    "office": "김포",
@@ -936,30 +960,6 @@
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151293",
    "first_seen": "2026-12-14T18:04:51+09:00"
-  },
-  {
-   "id": "gimpo-1151291",
-   "office": "김포",
-   "no": "2424",
-   "title": "[교육자원봉사자]은여울초등학교병설유치원 교육자원봉사자 모집",
-   "org": "교육자원봉사자",
-   "type": "기타",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151291",
-   "first_seen": "2026-12-14T18:04:51+09:00"
-  },
-  {
-   "id": "gimpo-1151288",
-   "office": "김포",
-   "no": "2423",
-   "title": "[마감] 사우초등학교 시간강사(5학년) 모십니다.",
-   "org": "마감",
-   "type": "초등기간제",
-   "posted": "2026-12-13",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151288",
-   "first_seen": "2026-12-13T14:31:42+09:00"
   },
   {
    "id": "ganghwa-4283",
