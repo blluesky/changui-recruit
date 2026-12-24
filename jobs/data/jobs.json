@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-24T00:02:01+09:00",
+ "updated": "2026-12-24T10:13:35+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T00:02:01+09:00"
+   "checked": "2026-12-24T10:13:35+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T00:02:01+09:00"
+   "checked": "2026-12-24T10:13:35+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4315",
+   "office": "강화",
+   "no": "3230",
+   "title": "2027학년도 늘품꿈터 봉사자 모집 공고",
+   "org": "양도초등학교",
+   "type": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-31",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B4%C3%C7%B0%B2%DE%C5%CD+%BA%C0%BB%E7%C0%DA+%B8%F0%C1%FD+",
+   "first_seen": "2026-12-24T10:13:35+09:00"
+  },
   {
    "id": "gimpo-1152591",
    "office": "김포",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-03",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C7%CF%C1%A1%C3%CA%B5%EE%C7%D0%B1%B3+2027%B3%E2%B5%B5+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4264",
-   "office": "강화",
-   "no": "3180",
-   "title": "2027년 불은초등학교 지방공무원 대체인력(시설관리직) 채용 공고",
-   "org": "불은초등학교",
-   "type": "",
-   "posted": "2026-12-03",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%BA%D2%C0%BA%C3%CA%B5%EE%C7%D0%B1%B3+%C1%F6%B9%E6%B0%F8%B9%AB%BF%F8+%B4%EB",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
