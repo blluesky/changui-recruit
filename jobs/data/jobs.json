@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-24T14:15:11+09:00",
+ "updated": "2026-12-24T14:30:56+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T14:15:11+09:00"
+   "checked": "2026-12-24T14:30:56+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T14:15:11+09:00"
+   "checked": "2026-12-24T14:30:56+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4319",
+   "office": "강화",
+   "no": "3234",
+   "title": "2027학년도 하점초 초등방과후, 돌봄 프로그램 개인위탁 외부강사 채용 재공고(드론, 역사)",
+   "org": "하점초등학교",
+   "type": "",
+   "posted": "2026-12-24",
+   "deadline": "2026-12-29",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C7%CF%C1%A1%C3%CA+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4%2C+%B5%B9",
+   "first_seen": "2026-12-24T14:30:56+09:00"
+  },
   {
    "id": "gimpo-1152725",
    "office": "김포",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-04",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%C0%CE%C3%B5%B3%AD%C1%A4%C6%F2%C8%AD%B1%B3%C0%B0%BF%F8+%B1%B3%B9%AB%C7%E0%C1%A4",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4268",
-   "office": "강화",
-   "no": "3184",
-   "title": "2027년 난정평화교육원(청소년평화교육센터 등 부속기관 포함) 지방공무원 대체인력(시설관리직 대체) 채용공고",
-   "org": "인천난정평화교육원",
-   "type": "",
-   "posted": "2026-12-04",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%B3%E2+%B3%AD%C1%A4%C6%F2%C8%AD%B1%B3%C0%B0%BF%F8%28%C3%BB%BC%D2%B3%E2%C6%F2%C8%AD%B1%B3",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
