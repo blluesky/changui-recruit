@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-24T12:05:49+09:00",
+ "updated": "2026-12-24T12:27:36+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T12:05:49+09:00"
+   "checked": "2026-12-24T12:27:36+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-24T12:05:49+09:00"
+   "checked": "2026-12-24T12:27:36+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152679",
+   "office": "김포",
+   "no": "2477",
+   "title": "2027학년도 수익자 방과후 프로그램 강사 채용 공고(김포초)",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-24",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152679",
+   "first_seen": "2026-12-24T12:27:36+09:00"
+  },
   {
    "id": "ganghwa-4318",
    "office": "강화",
@@ -1007,18 +1019,6 @@
    "posted": "2026-12-14",
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151371",
-   "first_seen": "2026-12-14T18:04:51+09:00"
-  },
-  {
-   "id": "gimpo-1151331",
-   "office": "김포",
-   "no": "2427",
-   "title": "(금란초등학교) 2027학년도 초등돌봄교실 특별활동 프로그램 지도강사 모집",
-   "org": "",
-   "type": "특기적성",
-   "posted": "2026-12-14",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151331",
    "first_seen": "2026-12-14T18:04:51+09:00"
   },
   {
