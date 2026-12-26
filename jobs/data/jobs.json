@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-26T22:25:44+09:00",
+ "updated": "2026-12-27T04:15:46+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-26T22:25:44+09:00"
+   "checked": "2026-12-27T04:15:46+09:00"
   },
   "강화": {
-   "ok": true,
-   "count": 50,
-   "checked": "2026-12-26T22:25:44+09:00"
+   "ok": false,
+   "error": "게시판 표가 없음 (HTTP 200, https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&page=1): ",
+   "checked": "2026-12-27T04:15:46+09:00",
+   "last_ok": "2026-12-26T22:25:44+09:00"
   }
  },
  "items": [
