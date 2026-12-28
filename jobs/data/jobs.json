@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-28T14:40:09+09:00",
+ "updated": "2026-12-28T14:50:53+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-28T14:40:09+09:00"
+   "checked": "2026-12-28T14:50:53+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-28T14:40:09+09:00"
+   "checked": "2026-12-28T14:50:53+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1152946",
+   "office": "김포",
+   "no": "2486",
+   "title": "[장기고등학교]2027학년도 음악과(우쿨렐레) 협력강사 채용 공고",
+   "org": "장기고등학교",
+   "type": "기타",
+   "posted": "2026-12-28",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152946",
+   "first_seen": "2026-12-28T14:50:53+09:00"
+  },
   {
    "id": "ganghwa-4321",
    "office": "강화",
@@ -948,18 +960,6 @@
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151713",
    "first_seen": "2026-12-16T15:35:29+09:00"
-  },
-  {
-   "id": "gimpo-1151700",
-   "office": "김포",
-   "no": "2436",
-   "title": "<김포금빛초>2027학년도 초등돌봄교실 특기적성 강사 모집 공고",
-   "org": "",
-   "type": "특기적성",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151700",
-   "first_seen": "2026-12-16T14:48:07+09:00"
   },
   {
    "id": "ganghwa-4292",
