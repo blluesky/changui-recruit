@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-29T07:57:18+09:00",
+ "updated": "2026-12-29T08:28:45+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-29T07:57:18+09:00"
+   "checked": "2026-12-29T08:28:45+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-29T07:57:18+09:00"
+   "checked": "2026-12-29T08:28:45+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4324",
+   "office": "강화",
+   "no": "3238",
+   "title": "[덕신고]2027학년도 학교회계직원(조리종사원, 배식원) 채용공고",
+   "org": "덕신고등학교",
+   "type": "",
+   "posted": "2026-12-29",
+   "deadline": "2027-01-05",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C7%D0%B1%B3%C8%B8%B0%E8%C1%F7%BF%F8%28%C1%B6%B8%AE%C1%BE%BB%E7%BF%F8",
+   "first_seen": "2026-12-29T08:28:45+09:00"
+  },
   {
    "id": "gimpo-1152975",
    "office": "김포",
@@ -24,18 +36,6 @@
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152975",
    "first_seen": "2026-12-28T15:59:27+09:00"
-  },
-  {
-   "id": "ganghwa-4323",
-   "office": "강화",
-   "no": "3238",
-   "title": "[덕신고]2027학년도 학교회계직원(조리종사원,배식원) 채용공고",
-   "org": "덕신고등학교 행정실",
-   "type": "",
-   "posted": "2026-12-28",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C7%D0%B1%B3%C8%B8%B0%E8%C1%F7%BF%F8%28%C1%B6%B8%AE%C1%BE%BB%E7%BF%F8",
-   "first_seen": "2026-12-28T15:54:09+09:00"
   },
   {
    "id": "ganghwa-4322",
