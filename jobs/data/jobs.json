@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-30T00:01:52+09:00",
+ "updated": "2026-12-30T08:05:47+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T00:01:52+09:00"
+   "checked": "2026-12-30T08:05:47+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T00:01:52+09:00"
+   "checked": "2026-12-30T08:05:47+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4329",
+   "office": "강화",
+   "no": "3243",
+   "title": "2027학년도 갑룡초등학교 학생오케스트라 지도강사 채용 공고",
+   "org": "갑룡초등학교",
+   "type": "",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-05",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B0%A9%B7%E6%C3%CA%B5%EE%C7%D0%B1%B3+%C7%D0%BB%FD%BF%C0%C4%C9%BD%BA",
+   "first_seen": "2026-12-30T08:05:47+09:00"
+  },
   {
    "id": "ganghwa-4328",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-10",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%BA%B4%BC%B3%C0%AF%C4%A1%BF%F8",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4277",
-   "office": "강화",
-   "no": "3193",
-   "title": "한국글로벌셰프고등학교 기간제근로자(조리종사원) 채용",
-   "org": "한국글로벌셰프고등학교",
-   "type": "",
-   "posted": "2026-12-09",
-   "deadline": "2030-12-31",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%C7%D1%B1%B9%B1%DB%B7%CE%B9%FA%BC%CE%C7%C1%B0%ED%B5%EE%C7%D0%B1%B3+%B1%E2%B0%A3%C1%A6%B1%D9%B7%CE%C0%DA%28%C1%B6",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
