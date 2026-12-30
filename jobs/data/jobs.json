@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-30T08:30:23+09:00",
+ "updated": "2026-12-30T10:00:51+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T08:30:23+09:00"
+   "checked": "2026-12-30T10:00:51+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T08:30:23+09:00"
+   "checked": "2026-12-30T10:00:51+09:00"
   }
  },
  "items": [
+  {
+   "id": "ganghwa-4330",
+   "office": "강화",
+   "no": "3244",
+   "title": "2027학년도 갑룡초등학교 늘품꿈터 봉사자 위촉 모집 공고",
+   "org": "갑룡초등학교",
+   "type": "",
+   "posted": "2026-12-30",
+   "deadline": "2027-01-06",
+   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B0%A9%B7%E6%C3%CA%B5%EE%C7%D0%B1%B3+%B4%C3%C7%B0%B2%DE%C5%CD+",
+   "first_seen": "2026-12-30T10:00:51+09:00"
+  },
   {
    "id": "ganghwa-4329",
    "office": "강화",
@@ -1199,18 +1211,6 @@
    "posted": "2026-12-10",
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=%BE%E7%BB%E7%C3%CA+2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE%B9%E6%B0%FA%C8%C4+%B5%B9%BA%BD",
-   "first_seen": "2026-12-11T15:22:01+09:00"
-  },
-  {
-   "id": "ganghwa-4278",
-   "office": "강화",
-   "no": "3194",
-   "title": "2027학년도 명신초등학교 병설유치원 방과후과정 특성화 프로그램 강사 모집 공고",
-   "org": "명신초등학교병설유치원",
-   "type": "",
-   "posted": "2026-12-10",
-   "deadline": "마감",
-   "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B8%ED%BD%C5%C3%CA%B5%EE%C7%D0%B1%B3+%BA%B4%BC%B3%C0%AF%C4%A1%BF%F8",
    "first_seen": "2026-12-11T15:22:01+09:00"
   }
  ]
