@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-30T10:00:51+09:00",
+ "updated": "2026-12-30T14:47:06+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T10:00:51+09:00"
+   "checked": "2026-12-30T14:47:06+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-30T10:00:51+09:00"
+   "checked": "2026-12-30T14:47:06+09:00"
   }
  },
  "items": [
@@ -444,6 +444,18 @@
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152526",
    "first_seen": "2026-12-23T14:21:44+09:00"
+  },
+  {
+   "id": "gimpo-1152513",
+   "office": "김포",
+   "no": "2470",
+   "title": "(김포가온유)2026학년도 김포가온유치원 교육자원봉사자 모집",
+   "org": "",
+   "type": "기타",
+   "posted": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1152513",
+   "first_seen": "2026-12-23T14:00:35+09:00"
   },
   {
    "id": "gimpo-1152513",
@@ -1044,18 +1056,6 @@
    "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%BC%B1%BF%F8%C3%CA%B5%EE%C7%D0%B1%B3+%C3%CA%B5%EE+%B9%E6%B0%FA",
    "first_seen": "2026-12-16T16:40:19+09:00"
-  },
-  {
-   "id": "gimpo-1151733",
-   "office": "김포",
-   "no": "2440",
-   "title": "[마송중앙초] 2027학년도 초등돌봄교실 특기적성 외부강사 모집 공고",
-   "org": "마송중앙초",
-   "type": "특기적성",
-   "posted": "2026-12-16",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151733",
-   "first_seen": "2026-12-16T16:35:02+09:00"
   },
   {
    "id": "ganghwa-4292",
