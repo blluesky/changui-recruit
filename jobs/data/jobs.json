@@ -1,18 +1,30 @@
 {
- "updated": "2026-12-31T13:24:15+09:00",
+ "updated": "2026-12-31T13:50:35+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T13:24:15+09:00"
+   "checked": "2026-12-31T13:50:35+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T13:24:15+09:00"
+   "checked": "2026-12-31T13:50:35+09:00"
   }
  },
  "items": [
+  {
+   "id": "gimpo-1153442",
+   "office": "김포",
+   "no": "2314",
+   "title": "2027 통진고등학교 특수학급 방과후학교 강사 채용 공고 (특수체육&비누공예, 연극치료&생활원예)",
+   "org": "",
+   "type": "특기적성",
+   "posted": "2026-12-31",
+   "deadline": "",
+   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1153442",
+   "first_seen": "2026-12-31T13:50:35+09:00"
+  },
   {
    "id": "gimpo-1153434",
    "office": "김포",
@@ -1056,18 +1068,6 @@
    "deadline": "",
    "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151776",
    "first_seen": "2026-12-17T09:51:55+09:00"
-  },
-  {
-   "id": "gimpo-1151774",
-   "office": "김포",
-   "no": "2264",
-   "title": "<마송중앙초>2027학년도 방과후 수익자 프로그램 개인위탁 외부강사 채용공고",
-   "org": "",
-   "type": "기타",
-   "posted": "2026-12-17",
-   "deadline": "",
-   "url": "https://www.gpoe.kr/gpoe/na/ntt/selectNttInfo.do?mi=9406&bbsId=5218&nttSn=1151774",
-   "first_seen": "2026-12-17T09:46:36+09:00"
   },
   {
    "id": "ganghwa-4297",
