@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-31T22:46:54+09:00",
+ "updated": "2027-01-01T00:05:17+09:00",
  "status": {
   "김포": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T22:46:54+09:00"
+   "checked": "2027-01-01T00:05:17+09:00"
   },
   "강화": {
    "ok": true,
    "count": 50,
-   "checked": "2026-12-31T22:46:54+09:00"
+   "checked": "2027-01-01T00:05:17+09:00"
   }
  },
  "items": [
@@ -309,7 +309,7 @@
    "org": "선원초등학교",
    "type": "",
    "posted": "2026-12-28",
-   "deadline": "2026-12-31",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%C3%CA%B5%EE+%B9%E6%B0%FA%C8%C4.%B8%C2%C3%E3%C7%FC+%C7%C1",
    "first_seen": "2026-12-28T14:40:09+09:00"
   },
@@ -321,7 +321,7 @@
    "org": "동광중학교",
    "type": "",
    "posted": "2026-12-28",
-   "deadline": "2026-12-31",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B1%E2%B0%A3%C1%A6%B1%B3%BF%F8%28%B1%B9%BE%EE%29+%C3%A4%BF%EB",
    "first_seen": "2026-12-28T14:40:09+09:00"
   },
@@ -501,7 +501,7 @@
    "org": "양도초등학교",
    "type": "",
    "posted": "2026-12-24",
-   "deadline": "2026-12-31",
+   "deadline": "마감",
    "url": "https://ganghwa.ice.go.kr/open/recruiting.asp?ptype=list&sfield=%C1%A6%B8%F1&sword=2027%C7%D0%B3%E2%B5%B5+%B4%C3%C7%B0%B2%DE%C5%CD+%BA%C0%BB%E7%C0%DA+%B8%F0%C1%FD+",
    "first_seen": "2026-12-24T10:13:35+09:00"
   },
